@@ -1,0 +1,101 @@
+{
+ "id": "25_cc_road_Anugola_00187265",
+ "kind": "cc_road",
+ "name": "Construction of CC Road from Petrol Pump to Umadei Mandir",
+ "district": "Anugola",
+ "block": "Chhendipada",
+ "gp": "Durgapur (GP)",
+ "lat": "20.9100183",
+ "lng": "84.8843",
+ "sanctioned_inr": "311661",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "poor",
+ "tier": "C",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 53.645,
+  "width_m": 3.962,
+  "cc124_mm": 125
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/d0g1Umd5RkgyR3Q3WTAzV3kyVE9RZz09",
+ "inputs": {
+  "text": "Construction of CC Road from Petrol Pump to Umadei Mandir",
+  "place": "Durgapur (GP), Chhendipada, Anugola, Odisha",
+  "lat": "20.9100183",
+  "lng": "84.8843",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 53.645,
+   "width_m": 3.962,
+   "cc124_mm": 125
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "wearing coat",
+     "no": 1.0,
+     "L": 176.0,
+     "B": 13.0,
+     "D": 0.41,
+     "qty": 938.08
+    }
+   ],
+   "total": [
+    1307.08,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "road",
+     "no": 2.0,
+     "L": 45.0,
+     "B": 0.41,
+     "D": 0.0,
+     "qty": 36.9
+    },
+    {
+     "desc": "road",
+     "no": 2.0,
+     "L": 176.0,
+     "B": 0.41,
+     "D": 0.0,
+     "qty": 144.32
+    }
+   ],
+   "total": [
+    181.22,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

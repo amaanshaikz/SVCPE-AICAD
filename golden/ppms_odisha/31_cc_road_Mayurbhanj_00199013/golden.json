@@ -1,0 +1,190 @@
+{
+ "id": "31_cc_road_Mayurbhanj_00199013",
+ "kind": "cc_road",
+ "name": "Const. of CC road from Asanabani to College Road Nuagan GP",
+ "district": "Mayurbhanj",
+ "block": "Udala",
+ "gp": "Nuagaon (GP)",
+ "lat": "21.6583772",
+ "lng": "86.502581",
+ "sanctioned_inr": "200000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 38.0,
+  "width_m": 3.65,
+  "cc124_mm": 75,
+  "cc136_mm": 100,
+  "cc136_width_m": 3.65,
+  "sand_mm": 100
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/ZmQzRGk2d1U1TWdlaFdrT2J0enJrQT09",
+ "inputs": {
+  "text": "Const. of CC road from Asanabani to College Road Nuagan GP",
+  "place": "Nuagaon (GP), Udala, Mayurbhanj, Odisha",
+  "lat": "21.6583772",
+  "lng": "86.502581",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.jpg"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 38.0,
+   "width_m": 3.65,
+   "cc124_mm": 75,
+   "cc136_mm": 100,
+   "cc136_width_m": 3.65,
+   "sand_mm": 100
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.65,
+   "inner_w_m": 3.15,
+   "cc124_mm": 75,
+   "cc136_mm": 100,
+   "sand_mm": 100,
+   "cutoff_w_mm": 250,
+   "cutoff_d_mm": 250,
+   "cutoff_sand_mm": 50,
+   "shoulder": "earth slopes both sides",
+   "conflicts": {
+    "cc124_mm": "drawing 100, estimate 75"
+   }
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 38.0,
+     "B": 0.25,
+     "D": 0.2,
+     "qty": 3.8
+    }
+   ],
+   "total": [
+    3.8,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 38.0,
+     "B": 0.25,
+     "D": 0.05,
+     "qty": 0.95
+    },
+    {
+     "desc": "Road surface",
+     "no": 1.0,
+     "L": 38.0,
+     "B": 3.15,
+     "D": 0.1,
+     "qty": 11.97
+    }
+   ],
+   "total": [
+    12.92,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303a",
+   "desc": "Cement concrete (1:3:6) with 4 cm. hard granite(Hand Broken) metal",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 38.0,
+     "B": 0.25,
+     "D": 0.25,
+     "qty": 4.75
+    },
+    {
+     "desc": "Road surface",
+     "no": 1.0,
+     "L": 38.0,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 13.87
+    }
+   ],
+   "total": [
+    18.62,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road surface",
+     "no": 1.0,
+     "L": 38.0,
+     "B": 3.65,
+     "D": 0.075,
+     "qty": 10.403
+    }
+   ],
+   "total": [
+    10.4025,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 38.0,
+     "B": 0.3,
+     "D": 0.0,
+     "qty": 22.8
+    }
+   ],
+   "total": [
+    22.8,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

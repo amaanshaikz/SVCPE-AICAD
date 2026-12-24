@@ -1,0 +1,167 @@
+{
+ "id": "27_cc_road_Kendrapada_00185886",
+ "kind": "cc_road",
+ "name": "CC ROAD FROM TEROHI RD ROAD TO BALIAJODI VILLAGE BALIAJODI",
+ "district": "Kendrapada",
+ "block": "Pattamundai",
+ "gp": "Bilikana (GP)",
+ "lat": "20.5166332",
+ "lng": "86.6695843",
+ "sanctioned_inr": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "C",
+ "estimate_quality": "good",
+ "tier": "C",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 64.008,
+  "width_m": 3.048,
+  "cc124_mm": 61,
+  "cc136_mm": 101,
+  "cc136_width_m": 3.048,
+  "sand_mm": 101
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/djJxL3JVd1lPOE9KL3JKNHFuNWdxUT09",
+ "inputs": {
+  "text": "CC ROAD FROM TEROHI RD ROAD TO BALIAJODI VILLAGE BALIAJODI",
+  "place": "Bilikana (GP), Pattamundai, Kendrapada, Odisha",
+  "lat": "20.5166332",
+  "lng": "86.6695843",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 64.008,
+   "width_m": 3.048,
+   "cc124_mm": 61,
+   "cc136_mm": 101,
+   "cc136_width_m": 3.048,
+   "sand_mm": 101
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "cutt off",
+     "no": 2.0,
+     "L": 210.0,
+     "B": 0.83,
+     "D": 0.5,
+     "qty": 174.3
+    }
+   ],
+   "total": [
+    174.3,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "WALL",
+     "no": 2.0,
+     "L": 210.0,
+     "B": 0.83,
+     "D": 0.33,
+     "qty": 115.038
+    }
+   ],
+   "total": [
+    692.307,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "WALL",
+     "no": 2.0,
+     "L": 210.0,
+     "B": 0.83,
+     "D": 0.5,
+     "qty": 174.3
+    },
+    {
+     "desc": "ROAD BASE",
+     "no": 1.0,
+     "L": 210.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 693.0
+    }
+   ],
+   "total": [
+    867.3,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "WALL",
+     "no": 2.0,
+     "L": 210.0,
+     "B": 0.91,
+     "D": 0.0,
+     "qty": 382.2
+    }
+   ],
+   "total": [
+    382.2,
+    "Sft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 210.0,
+     "B": 10.0,
+     "D": 0.2,
+     "qty": 420.0
+    }
+   ],
+   "total": [
+    420.0,
+    "Cft"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

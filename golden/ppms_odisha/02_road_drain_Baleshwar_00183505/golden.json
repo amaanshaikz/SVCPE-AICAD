@@ -1,0 +1,239 @@
+{
+ "id": "02_road_drain_Baleshwar_00183505",
+ "kind": "road_drain",
+ "name": "Const Of CC road with drain from Natapada Gupta Naik house to Balibil",
+ "district": "Baleshwar",
+ "block": "Nilagiri",
+ "gp": "Matiali (GP)",
+ "lat": "21.5559717",
+ "lng": "86.6989917",
+ "sanctioned_inr": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 35.052,
+  "width_m": 3.048,
+  "cc124_mm": 101,
+  "cc136_mm": 101,
+  "cc136_width_m": 2.591,
+  "sand_mm": 101
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/WkFuUi92OHFwUjV4V3RLenVYRjlGdz09",
+ "inputs": {
+  "text": "Const Of CC road with drain from Natapada Gupta Naik house to Balibil",
+  "place": "Matiali (GP), Nilagiri, Baleshwar, Odisha",
+  "lat": "21.5559717",
+  "lng": "86.6989917",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.jpeg"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 35.052,
+   "width_m": 3.048,
+   "cc124_mm": 101,
+   "cc136_mm": 101,
+   "cc136_width_m": 2.591,
+   "sand_mm": 101
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.048,
+   "width_src": "estimate 10 ft",
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "sand_mm": 200,
+   "cutoff_w_mm": 225,
+   "cutoff_d_mm": 400,
+   "cutoff_sand_mm": 50,
+   "note": "name says road+drain; drawing shows CC road between CC 1:3:6 cutoff walls"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "drain bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 3.0,
+     "D": 3.0,
+     "qty": 1035.0
+    }
+   ],
+   "total": [
+    30.52905,
+    "Cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "drain bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 3.0,
+     "D": 0.33,
+     "qty": 113.85
+    },
+    {
+     "desc": "bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 8.5,
+     "D": 0.33,
+     "qty": 322.575
+    }
+   ],
+   "total": [
+    450.225,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "drain bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 3.0,
+     "D": 0.33,
+     "qty": 113.85
+    },
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 115.0,
+     "B": 0.83,
+     "D": 1.66,
+     "qty": 316.894
+    },
+    {
+     "desc": "c.c road bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 8.5,
+     "D": 0.33,
+     "qty": 322.575
+    }
+   ],
+   "total": [
+    839.569,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "drain bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 1.33,
+     "D": 0.2,
+     "qty": 30.59
+    },
+    {
+     "desc": "road bed",
+     "no": 1.0,
+     "L": 115.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 379.5
+    }
+   ],
+   "total": [
+    410.09,
+    "Cft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "drain wall",
+     "no": 2.0,
+     "L": 2.0,
+     "B": 115.0,
+     "D": 1.83,
+     "qty": 841.8
+    },
+    {
+     "desc": "cutt off",
+     "no": 1.0,
+     "L": 2.0,
+     "B": 115.0,
+     "D": 0.5,
+     "qty": 115.0
+    },
+    {
+     "desc": "bed",
+     "no": 1.0,
+     "L": 2.0,
+     "B": 115.0,
+     "D": 0.66,
+     "qty": 151.8
+    }
+   ],
+   "total": [
+    1108.6,
+    "Sft"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "Plastering",
+   "code": "AR1027",
+   "desc": "6mm thick cement Plaster in CM (1:4) over R.C.C. surfaces including chipping (Inside)",
+   "rows": [
+    {
+     "desc": "drain side",
+     "no": 1.0,
+     "L": 2.0,
+     "B": 115.0,
+     "D": 1.83,
+     "qty": 420.9
+    }
+   ],
+   "total": [
+    420.9,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

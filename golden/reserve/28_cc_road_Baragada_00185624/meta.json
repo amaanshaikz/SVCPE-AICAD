@@ -1,0 +1,28 @@
+{
+ "name": "Const of CC Road From Majhipada to Talipada",
+ "code": "OD/347/3319/116527/379962/00185624",
+ "district": "Baragada",
+ "block": "Rajbodasambar",
+ "gp": "Loharpali (GP)",
+ "kind": "cc_road",
+ "lat": "21.0233704",
+ "lng": "82.9853471",
+ "sanctioned": "400000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/R2NjSS9DdytxNDNiS2hGeEpWV3YvZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3319/116527/6afdbc8b7e4e5.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795014666.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795014664.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795014665.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795014668.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795014665.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3319/116527/6afdbc8b9de94.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3319/116527/6afdbc8ba9e9b.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0c04810a0ab.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0c057f9433f.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b150af484a75.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795014719.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796818299.pdf"
+ }
+}

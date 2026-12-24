@@ -1,0 +1,28 @@
+{
+ "name": "Construction of Drain at Ketupal Jena Sahi",
+ "code": "OD/360/3434/119034/396082/00183068",
+ "district": "Kendrapada",
+ "block": "Aali",
+ "gp": "Ketupal (GP)",
+ "kind": "drain",
+ "lat": "20.6765725",
+ "lng": "86.4849054",
+ "sanctioned": "312974",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/QUFqL3BYN0F3cjZVSS9oV1ltM3pZUT09",
+ "files": {
+  "drawing.jpeg": "https://ppms.odisha.gov.in/upload/drawing/3434/119034/6aec3609ca8ac.jpeg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794986731.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794986729.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794986730.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794986734.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794986730.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3434/119034/6aec3609d255d.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3434/119034/6aec3609d978d.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07dec5b6ad2.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07df32e959f.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0d31687b58c.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795070427.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1797329970.pdf"
+ }
+}

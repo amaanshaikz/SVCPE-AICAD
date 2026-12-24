@@ -1,0 +1,28 @@
+{
+ "name": "Const Of CC drain from shikarkhunta saluku majhi house to bunu marandi house Mahisasole GP",
+ "code": "OD/365/3491/120118/390439/00175643",
+ "district": "Mayurbhanj",
+ "block": "Betanati",
+ "gp": "Mahisasole (GP)",
+ "kind": "drain",
+ "lat": "21.6220722",
+ "lng": "86.9472004",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/Zll5SU9LQ0VTTXVScSs5ekJHM0FJUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/6ab7d73115489.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1790434064.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1790434057.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1790434063.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1790434066.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1790434058.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/6ab7d73127dff.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/6ab7d73133925.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ad4608e8bd47.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ad4610ae46cd.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6adc64a7bb952.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1790434104.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1793881404.pdf"
+ }
+}

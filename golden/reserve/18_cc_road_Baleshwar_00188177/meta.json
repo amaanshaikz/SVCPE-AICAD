@@ -1,0 +1,28 @@
+{
+ "name": "CONSTRUCTION OF CC ROAD FROM BARENDRA NAYAK CHHAK CC ROAD TO HARIJAN SAHI AT MAHESPUR",
+ "code": "OD/346/3302/275572/391646/00188177",
+ "district": "Baleshwar",
+ "block": "Bhograi",
+ "gp": "Maheshpur (GP)",
+ "kind": "cc_road",
+ "lat": "21.6789249",
+ "lng": "87.3878016",
+ "sanctioned": "500000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/R3BpUHJJdEwwazZUNWN5QWErc29EZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3302/275572/6b067101dc8c9.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795584773.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795584771.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795584772.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795584775.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795584772.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3302/275572/6b067101e7b59.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3302/275572/6b067101eeeb5.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0a33875dbbf.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0a7cdf01faf.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b111081da978.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795584814.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796637139.pdf"
+ }
+}

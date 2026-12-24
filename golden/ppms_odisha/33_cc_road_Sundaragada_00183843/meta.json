@@ -1,0 +1,28 @@
+{
+ "name": "Construction of C.C. Road at Ekma Lalmatia PMGSY road to Sadhu house",
+ "code": "OD/373/3574/121541/384071/00183843",
+ "district": "Sundaragada",
+ "block": "Badagan",
+ "gp": "Ekma (GP)",
+ "kind": "cc_road",
+ "lat": "22.3151457",
+ "lng": "84.3102566",
+ "sanctioned": "500000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/U1pOaTRqZUJpbEdYVEkyNDNZaENBUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3574/121541/6aed40c27f145.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793934085.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793934083.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793934084.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793934086.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793934084.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3574/121541/6aed40c298048.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3574/121541/6aed40c2a2cbf.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afa930d319c8.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd46cdb4342.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b000e3a3e491.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793934161.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796375200.pdf"
+ }
+}

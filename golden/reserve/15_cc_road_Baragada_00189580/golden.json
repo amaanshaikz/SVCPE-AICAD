@@ -1,0 +1,69 @@
+{
+ "id": "15_cc_road_Baragada_00189580",
+ "kind": "cc_road",
+ "name": "Const of CC Road on Lastala Harijanpada village at village Lastala",
+ "district": "Baragada",
+ "block": "Attabira",
+ "gp": "Manapada (GP)",
+ "lat": "21.3986932",
+ "lng": "83.7073128",
+ "sanctioned_inr": "443021",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "C",
+ "estimate_quality": "poor",
+ "tier": "C",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre"
+ },
+ "note": "estimate has no measurement rows",
+ "source": "https://ppms.odisha.gov.in/asset-view/WXR3UkpzZjZsOXVSOGh4c2t4dVk1UT09",
+ "inputs": {
+  "text": "Const of CC Road on Lastala Harijanpada village at village Lastala",
+  "place": "Manapada (GP), Attabira, Baragada, Odisha",
+  "lat": "21.3986932",
+  "lng": "83.7073128",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre"
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [],
+   "total": [
+    60.225,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [],
+   "total": [
+    33.0,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

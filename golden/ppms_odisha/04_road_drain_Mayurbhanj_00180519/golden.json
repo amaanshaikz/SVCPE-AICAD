@@ -1,0 +1,243 @@
+{
+ "id": "04_road_drain_Mayurbhanj_00180519",
+ "kind": "road_drain",
+ "name": "Construction Of CC Road and Drain front Arjunbilla Masalkata sahi mania House to Naya Hansdah house",
+ "district": "Mayurbhanj",
+ "block": "Bisoi",
+ "gp": "Asana (GP)",
+ "lat": "22.09682",
+ "lng": "86.2565583",
+ "sanctioned_inr": "500000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 67.056,
+  "width_m": 3.658,
+  "cc124_mm": 101,
+  "cc136_mm": 101,
+  "cc136_width_m": 3.658,
+  "sand_mm": 101
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/WWJvS2xvTHdpUlNMeHp2ckdFeXRZZz09",
+ "inputs": {
+  "text": "Construction Of CC Road and Drain front Arjunbilla Masalkata sahi mania House to Naya Hansdah house",
+  "place": "Asana (GP), Bisoi, Mayurbhanj, Odisha",
+  "lat": "22.09682",
+  "lng": "86.2565583",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.jpeg"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 67.056,
+   "width_m": 3.658,
+   "cc124_mm": 101,
+   "cc136_mm": 101,
+   "cc136_width_m": 3.658,
+   "sand_mm": 101
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.65,
+   "cc124_mm": 75,
+   "cc136_mm": 75,
+   "cutoff_cc136_mm": 225,
+   "sand_inner_mm": 100,
+   "sand_outer_mm": 75,
+   "camber_pct": 3,
+   "shoulder_earth_m": 0.6,
+   "note": "drawing has layer summary table and 3D view"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "C/O",
+     "no": 2.0,
+     "L": 220.0,
+     "B": 0.75,
+     "D": 0.66,
+     "qty": 217.8
+    },
+    {
+     "desc": "Drain",
+     "no": 1.0,
+     "L": 126.5,
+     "B": 3.0,
+     "D": 2.16,
+     "qty": 819.72
+    }
+   ],
+   "total": [
+    1037.52,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "C/O",
+     "no": 2.0,
+     "L": 220.0,
+     "B": 0.75,
+     "D": 0.33,
+     "qty": 108.9
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 220.0,
+     "B": 10.5,
+     "D": 0.33,
+     "qty": 762.3
+    },
+    {
+     "desc": "Drain",
+     "no": 1.0,
+     "L": 126.5,
+     "B": 3.0,
+     "D": 0.5,
+     "qty": 189.75
+    }
+   ],
+   "total": [
+    1060.95,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303a",
+   "desc": "Cement concrete (1:3:6) with 4 cm. hard granite(Hand Broken) metal",
+   "rows": [
+    {
+     "desc": "C/O",
+     "no": 2.0,
+     "L": 220.0,
+     "B": 0.75,
+     "D": 0.66,
+     "qty": 217.8
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 220.0,
+     "B": 12.0,
+     "D": 0.33,
+     "qty": 871.2
+    },
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 126.5,
+     "B": 3.0,
+     "D": 0.5,
+     "qty": 189.75
+    },
+    {
+     "desc": "Drain wall",
+     "no": 2.0,
+     "L": 126.5,
+     "B": 1.0,
+     "D": 1.0,
+     "qty": 253.0
+    }
+   ],
+   "total": [
+    1531.75,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 220.0,
+     "B": 12.0,
+     "D": 0.33,
+     "qty": 871.2
+    },
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 126.5,
+     "B": 1.0,
+     "D": 0.16,
+     "qty": 20.24
+    },
+    {
+     "desc": "Wall Top",
+     "no": 2.0,
+     "L": 126.5,
+     "B": 1.0,
+     "D": 0.16,
+     "qty": 40.48
+    }
+   ],
+   "total": [
+    931.92,
+    "Cft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Side",
+     "no": 2.0,
+     "L": 220.0,
+     "B": 0.0,
+     "D": 1.0,
+     "qty": 440.0
+    },
+    {
+     "desc": "Drain wall",
+     "no": 2.0,
+     "L": 126.5,
+     "B": 0.0,
+     "D": 1.16,
+     "qty": 293.48
+    }
+   ],
+   "total": [
+    733.48,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

@@ -1,0 +1,27 @@
+{
+ "name": "CONST OF CC ROAD FROM HARIJAN SAHI TO BANUA SAHI KUSUMI UNDER KAMTA GP",
+ "code": "OD/366/3521/120560/427985/00187934",
+ "district": "Nabarangpur",
+ "block": "Tentulikhunti",
+ "gp": "Kamta (GP)",
+ "kind": "cc_road",
+ "lat": "19.3430048",
+ "lng": "82.6618181",
+ "sanctioned": "300000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/dXdkQlJtMUhTSFhobVBMUlZhQWtRZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3521/120560/6b1a78dc66739.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1796898107.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1796898105.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1796898106.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1796898109.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1796898106.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3521/120560/6b1a78dc77431.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3521/120560/6b1a78dc80bdd.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1a988e5cb85.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1b91ef183da.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1b9456c6c9c.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1796898174.pdf"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "name": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM SHIKHARKHUNTA BIKASH MOHANT HOUSE TO KATI MOHANTA HOUSE",
+ "code": "OD/365/3491/120118/390439/00183499",
+ "district": "Mayurbhanj",
+ "block": "Betanati",
+ "gp": "Mahisasole (GP)",
+ "kind": "road_drain",
+ "lat": "21.6201997",
+ "lng": "86.9472686",
+ "sanctioned": "398600",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/eW5ubkFadEFqdkZJZGNURVVlZ1B2UT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3491/120118/6aec2b8791395.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793867217.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793867215.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793867216.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793867218.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793867216.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3491/120118/6aec2b87a6b5c.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3491/120118/6aec2b87aebc6.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aed50ed23a69.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aed513955b41.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afc0f85b5a29.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793867417.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796811892.pdf"
+ }
+}

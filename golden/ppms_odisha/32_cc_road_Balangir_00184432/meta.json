@@ -1,0 +1,28 @@
+{
+ "name": "Construction of CC Road from Jayaram bariha house to gangasagar Bhoi house",
+ "code": "OD/345/3284/115767/419906/00184432",
+ "district": "Balangir",
+ "block": "Agalpur",
+ "gp": "Jharnipali (GP)",
+ "kind": "cc_road",
+ "lat": "20.9133789",
+ "lng": "83.4138949",
+ "sanctioned": "400000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/UldoTE5qS3p0bXlwQWFVRmZuSHB5Zz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3284/115767/6aed171618d31.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793923630.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793923629.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793923629.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793923632.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793923629.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3284/115767/6aed1a19dd6ea.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3284/115767/6aed1a19e8b72.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aed688a271e5.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aed6adf7baab.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aed73f0a5104.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793923744.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1795087809.pdf"
+ }
+}

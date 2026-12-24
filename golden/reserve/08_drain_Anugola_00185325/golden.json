@@ -1,0 +1,191 @@
+{
+ "id": "08_drain_Anugola_00185325",
+ "kind": "drain",
+ "name": "Construction of cc drain from Maguni Bhoi house to Jyoti Sahoo house at Balunga Khamar, Kandhal GP",
+ "district": "Anugola",
+ "block": "Talacher",
+ "gp": "Kandhal (GP)",
+ "lat": "20.9715873",
+ "lng": "85.1988575",
+ "sanctioned_inr": "200000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "B",
+ "estimate_quality": "good",
+ "tier": "B",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "cc136_mm": 100,
+  "cc136_width_m": 1.0,
+  "sand_mm": 100,
+  "length_m": 34.0,
+  "rcc_bed_width_m": 1.0,
+  "rcc_bed_mm": 100,
+  "wall_height_m": 0.8,
+  "rcc": true
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/dHVsQWxsRWU5VDZONHJ4TGsxTkFWUT09",
+ "inputs": {
+  "text": "Construction of cc drain from Maguni Bhoi house to Jyoti Sahoo house at Balunga Khamar, Kandhal GP",
+  "place": "Kandhal (GP), Talacher, Anugola, Odisha",
+  "lat": "20.9715873",
+  "lng": "85.1988575",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.jpeg"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "cc136_mm": 100,
+   "cc136_width_m": 1.0,
+   "sand_mm": 100,
+   "length_m": 34.0,
+   "rcc_bed_width_m": 1.0,
+   "rcc_bed_mm": 100,
+   "wall_height_m": 0.8,
+   "rcc": true
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "drain",
+     "no": 1.0,
+     "L": 34.0,
+     "B": 1.0,
+     "D": 1.0,
+     "qty": 34.0
+    }
+   ],
+   "total": [
+    34.0,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "drain",
+     "no": 1.0,
+     "L": 34.0,
+     "B": 1.0,
+     "D": 0.1,
+     "qty": 3.4
+    }
+   ],
+   "total": [
+    3.4,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "drain",
+     "no": 1.0,
+     "L": 34.0,
+     "B": 1.0,
+     "D": 0.1,
+     "qty": 3.4
+    }
+   ],
+   "total": [
+    3.4,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0404A",
+   "desc": "Reinforced cement concrete work of M-20 grade with 20mm & down grade size black hard crush",
+   "rows": [
+    {
+     "desc": "drain wall",
+     "no": 2.0,
+     "L": 34.0,
+     "B": 0.15,
+     "D": 0.75,
+     "qty": 7.65
+    },
+    {
+     "desc": "drain raft",
+     "no": 1.0,
+     "L": 34.0,
+     "B": 1.0,
+     "D": 0.1,
+     "qty": 3.4
+    }
+   ],
+   "total": [
+    11.05,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0409",
+   "desc": "Supplying, fitting, and placing uncoated HYSD bar reinforcement including labor charges fo",
+   "rows": [
+    {
+     "desc": "ms rod",
+     "no": 13.43,
+     "L": 0.0,
+     "B": 0.0,
+     "D": 0.0,
+     "qty": 7.789
+    }
+   ],
+   "total": [
+    7.7894,
+    "Qntl"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "drain wall",
+     "no": 2.0,
+     "L": 34.0,
+     "B": 0.0,
+     "D": 0.8,
+     "qty": 108.8
+    }
+   ],
+   "total": [
+    108.8,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

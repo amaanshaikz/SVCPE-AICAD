@@ -1,0 +1,362 @@
+{
+ "id": "T1_cc_bt_road_Shadnagar_UIDF",
+ "kind": "cc_road+bt_road",
+ "name": "Laying of Major & internal CC Roads at various locations in Ward No.1 to 14 of Shadnagar Municipality and Laying of Major & internal CC Roads at various locations in Ward No.15 to 28 and Construction of Drains at various locations of Ward No.1 to 28 of Shadnagar Municipality & BT Road from Kothur R&B Road at Bharat Petrol Bunk to Veerlapally Village Road in Ward No.1 (within Municipal limits) of Shadnagar Municipality under UIDF Scheme for the Financial year 2024-25",
+ "district": "Rangareddy",
+ "block": "Shadnagar Municipality",
+ "gp": "Wards 1-12",
+ "lat": "17.07",
+ "lng": "78.20",
+ "sanctioned_inr": "97000000",
+ "scheme": "UIDF 2024-25",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 0,
+ "params_auto": {},
+ "note": "SVCPE client file. Estimate covers Wards 1-12 (57 roads, 7,494 m of 4 m CC road) + 530 m BT widening + 280 m CC widening. lat/lng is the town centre, not the work site.",
+ "source": "client file: EST CC RD CUM BT RD.pdf (SVCPE, SoR 2026-27)",
+ "in_golden_set": true,
+ "inputs": {
+  "text": "Laying of Major & internal CC Roads at various locations in Ward No.1 to 14 of Shadnagar Municipality and Laying of Major & internal CC Roads at various locations in Ward No.15 to 28 and Construction of Drains at various locations of Ward No.1 to 28 of Shadnagar Municipality & BT Road from Kothur R&B Road at Bharat Petrol Bunk to Veerlapally Village Road in Ward No.1 (within Municipal limits) of Shadnagar Municipality under UIDF Scheme for the Financial year 2024-25",
+  "place": "Shadnagar Municipality, Rangareddy district, Telangana",
+  "lat": "17.07",
+  "lng": "78.20",
+  "lat_lng_note": "approx. town centre",
+  "roads": "roads.csv (ward, location, length, existing surface)",
+  "photos": [],
+  "location_map": null,
+  "survey": null
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf",
+   "drawing.png"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {},
+  "params_verified": {
+   "sections": [
+    {
+     "id": "cc_overlay",
+     "structure": "cc_road_overlay_on_existing_cc",
+     "applies_to": "Damaged CC roads (1,065 m)",
+     "width_m": 4.0,
+     "m30_pcc_mm": 150,
+     "pcc_m10_mm": 75,
+     "base": "existing CC road dismantled 150 mm; existing GSB & WMM reused",
+     "shoulder": "earthen 0.50 m each side, 112.5 mm",
+     "conflicts": {}
+    },
+    {
+     "id": "cc_new",
+     "structure": "cc_road_new",
+     "applies_to": "Gravel roads (6,429 m)",
+     "width_m": 4.0,
+     "m30_pcc_mm": 150,
+     "pcc_m10_mm": 75,
+     "pcc_m10_width_m": 4.1,
+     "gsb_mm": 150,
+     "gsb_width_m": 4.2,
+     "excavation": "4.20 m x 225 mm",
+     "shoulder": "earthen 0.50 m each side, 112.5 mm",
+     "conflicts": {
+      "pcc_m10_mm": "drawing 100, estimate 75"
+     }
+    },
+    {
+     "id": "bt_widen",
+     "structure": "bt_road_widening",
+     "applies_to": "Kothur R&B Road to Veerlapally (530 m)",
+     "existing_width_m": 3.75,
+     "widening_m": 3.75,
+     "width_m": 7.5,
+     "bc_mm": 30,
+     "dbm_mm": 50,
+     "wmm_mm": 225,
+     "gsb_mm": 200,
+     "prime_coat": "CSS1 0.70 kg/sqm",
+     "tack_coat": "RS-1 0.20 kg/sqm",
+     "excavation": "widening 3.75 m x 500 mm",
+     "shoulder": "gravel 0.50 m each side, 50 mm",
+     "marking": "thermoplastic 2.5 mm: 2 edge lines + centre line",
+     "conflicts": {}
+    },
+    {
+     "id": "cc_widen",
+     "structure": "cc_road_widening",
+     "applies_to": "existing CC road (280 m)",
+     "existing_width_m": 3.75,
+     "widening_m": 3.25,
+     "width_m": 7.0,
+     "m30_pcc_mm": 150,
+     "m30_over": "full 7.00 m",
+     "widening_pcc_m10_mm": 75,
+     "widening_gsb_mm": 150,
+     "excavation": "widening 3.25 m x 500 mm",
+     "shoulder": "gravel 0.50 m each side, 50 mm",
+     "conflicts": {}
+    }
+   ],
+   "joints": "transverse grooves every 2.0 m + one longitudinal groove (estimate), cut 2-4 mm to 1/3 depth",
+   "finishing": "vacuum dewatering",
+   "manholes": "raise 240 sewer manholes by 0.1 m; 240 HD-20 covers 560 mm clear",
+   "sor": "Telangana SoR 2026-27 (Steel 55,000/MT, Cement 5,500/MT)",
+   "works_cost_inr": 76288684.27,
+   "total_cost_inr": 97000000
+  },
+  "status": "verified from SVCPE drawing 04 + estimate; engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts"
+ },
+ "items": [
+  {
+   "code": "RBR-STCL-15",
+   "desc": "Dismantling existing CC pavement",
+   "qty": 639.0,
+   "unit": "Cum",
+   "rate": 1930.75,
+   "amount": 1233749.25,
+   "section": "cc_overlay",
+   "no": 1
+  },
+  {
+   "code": "RBR-EECD-5",
+   "desc": "Excavation for roadway in soil",
+   "qty": 6075.41,
+   "unit": "Cum",
+   "rate": 78.62,
+   "amount": 477648.73,
+   "section": "cc_new",
+   "no": 2
+  },
+  {
+   "code": "RBR-SBBS-1 A III",
+   "desc": "GSB Grading VI",
+   "qty": 4050.27,
+   "unit": "Cum",
+   "rate": 1967.28,
+   "amount": 7968015.17,
+   "section": "cc_new",
+   "no": 3
+  },
+  {
+   "code": "RBR-FNDN-4-I-(i)",
+   "desc": "PCC M10 lean mix below CC road",
+   "qty": 2296.42,
+   "unit": "Cum",
+   "rate": 6029.8,
+   "amount": 13846953.32,
+   "section": "cc_new+cc_overlay",
+   "no": 4
+  },
+  {
+   "code": "RBR-CCPV-5",
+   "desc": "M30 PCC pavement",
+   "qty": 4496.4,
+   "unit": "Cum",
+   "rate": 7712.48,
+   "amount": 34678395.07,
+   "section": "cc_new+cc_overlay",
+   "no": 5
+  },
+  {
+   "code": "NS",
+   "desc": "Vacuum dewatering of CC floor",
+   "qty": 29976.0,
+   "unit": "sqm",
+   "rate": 86.35,
+   "amount": 2588427.6,
+   "section": "cc_new+cc_overlay",
+   "no": 6
+  },
+  {
+   "code": "NS",
+   "desc": "Groove cutting 2-4 mm, 1/3 depth",
+   "qty": 22478.0,
+   "unit": "Rmt",
+   "rate": 68.17,
+   "amount": 1532325.26,
+   "section": "cc_new+cc_overlay",
+   "no": 7
+  },
+  {
+   "code": "NS",
+   "desc": "Carting surplus earth / dismantled material",
+   "qty": 4891.79,
+   "unit": "Cum",
+   "rate": 74.8,
+   "amount": 365905.89,
+   "section": "cc_new+cc_overlay",
+   "no": 8
+  },
+  {
+   "code": "RBR-EECD-15",
+   "desc": "Earthen shoulders",
+   "qty": 723.26,
+   "unit": "Cum",
+   "rate": 126.65,
+   "amount": 91600.88,
+   "section": "cc_new",
+   "no": 9
+  },
+  {
+   "code": "NS",
+   "desc": "Raising sewer manholes 0.1 m (900 dia)",
+   "qty": 240.0,
+   "unit": "No's",
+   "rate": 1178.78,
+   "amount": 282907.2,
+   "section": "cc_new+cc_overlay",
+   "no": 10
+  },
+  {
+   "code": "NS",
+   "desc": "Manhole covers HD-20, 560 dia (BIS 12592)",
+   "qty": 240.0,
+   "unit": "No's",
+   "rate": 3085.78,
+   "amount": 740587.2,
+   "section": "cc_new+cc_overlay",
+   "no": 11
+  },
+  {
+   "code": "RBR-EECD-5",
+   "desc": "Excavation for roadway in soil",
+   "qty": 1448.75,
+   "unit": "Cum",
+   "rate": 78.62,
+   "amount": 113900.73,
+   "section": "bt_widen+cc_widen",
+   "no": 12
+  },
+  {
+   "code": "RBR-SBBS-1 A III",
+   "desc": "GSB Grading VI",
+   "qty": 931.5,
+   "unit": "Cum",
+   "rate": 1967.28,
+   "amount": 1832521.32,
+   "section": "bt_widen+cc_widen",
+   "no": 13
+  },
+  {
+   "code": "RBR-SBBS-11 B",
+   "desc": "Wet mix macadam",
+   "qty": 894.38,
+   "unit": "Cum",
+   "rate": 2379.78,
+   "amount": 2128427.64,
+   "section": "bt_widen",
+   "no": 14
+  },
+  {
+   "code": "RBR-BASC-1(b)",
+   "desc": "Prime coat CSS1 @0.70 kg/sqm",
+   "qty": 3975.0,
+   "unit": "Sqm",
+   "rate": 102.35,
+   "amount": 406841.25,
+   "section": "bt_widen",
+   "no": 15
+  },
+  {
+   "code": "RBR-BASC-7",
+   "desc": "DBM Grade II",
+   "qty": 198.75,
+   "unit": "Cum",
+   "rate": 14244.87,
+   "amount": 2831167.91,
+   "section": "bt_widen",
+   "no": 16
+  },
+  {
+   "code": "RBR-BASC-2(V)",
+   "desc": "Tack coat RS-1 @0.20 kg/sqm",
+   "qty": 3975.0,
+   "unit": "Sqm",
+   "rate": 19.01,
+   "amount": 75564.75,
+   "section": "bt_widen",
+   "no": 17
+  },
+  {
+   "code": "RBR-BASC-9",
+   "desc": "Bituminous concrete",
+   "qty": 119.25,
+   "unit": "Cum",
+   "rate": 16551.64,
+   "amount": 1973783.07,
+   "section": "bt_widen",
+   "no": 18
+  },
+  {
+   "code": "RBR-FNDN-4-I-(i)",
+   "desc": "PCC M10 in widening portion",
+   "qty": 68.25,
+   "unit": "Cum",
+   "rate": 6029.8,
+   "amount": 411533.85,
+   "section": "cc_widen",
+   "no": 19
+  },
+  {
+   "code": "RBR-CCPV-5",
+   "desc": "M30 PCC pavement full 7.00 m",
+   "qty": 294.0,
+   "unit": "Cum",
+   "rate": 7712.48,
+   "amount": 2267469.12,
+   "section": "cc_widen",
+   "no": 20
+  },
+  {
+   "code": "NS",
+   "desc": "Vacuum dewatering",
+   "qty": 1960.0,
+   "unit": "sqm",
+   "rate": 86.35,
+   "amount": 169246.0,
+   "section": "cc_widen",
+   "no": 21
+  },
+  {
+   "code": "NS",
+   "desc": "Groove cutting",
+   "qty": 1253.0,
+   "unit": "Rmt",
+   "rate": 68.17,
+   "amount": 85417.01,
+   "section": "cc_widen",
+   "no": 22
+  },
+  {
+   "code": "BLD-CSTN-2-8 (16)",
+   "desc": "Gravel shoulders",
+   "qty": 40.5,
+   "unit": "Cum",
+   "rate": 404.86,
+   "amount": 16396.83,
+   "section": "bt_widen+cc_widen",
+   "no": 23
+  },
+  {
+   "code": "NS",
+   "desc": "Thermoplastic road marking 2.5 mm (unit printed as Cum; quantity is area in sqm)",
+   "qty": 158.95,
+   "unit": "Cum",
+   "rate": 728.0,
+   "amount": 115715.6,
+   "section": "bt_widen",
+   "no": 24
+  },
+  {
+   "code": "NS",
+   "desc": "Carting 50% of earthwork",
+   "qty": 724.38,
+   "unit": "Cum",
+   "rate": 74.8,
+   "amount": 54183.62,
+   "section": "bt_widen+cc_widen",
+   "no": 25
+  }
+ ]
+}

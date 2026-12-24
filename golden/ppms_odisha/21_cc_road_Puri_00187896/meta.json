@@ -1,0 +1,27 @@
+{
+ "name": "DEV OF CC ROAD FROM TARINI CHHAKA TO PRASAN PARIDA HOUSE AT BELAPADA",
+ "code": "OD/369/3538/120920/408639/00187896",
+ "district": "Puri",
+ "block": "Delanga",
+ "gp": "Muninda (GP)",
+ "kind": "cc_road",
+ "lat": "20.0405249",
+ "lng": "85.7165856",
+ "sanctioned": "200077",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/RWNMbWNEaC9PeEJUSmNmUm5sdnhpQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3538/120920/6b17bcb59fd62.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1796720146.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1796720145.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1796720146.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1796720148.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1796720145.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3538/120920/6b17bcb5a8991.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3538/120920/6b17bcb5b181d.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1fb29a5323b.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1fb37f3fd5e.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1fb43cab94f.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1796720185.pdf"
+ }
+}

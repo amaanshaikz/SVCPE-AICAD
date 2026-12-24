@@ -1,0 +1,2 @@
+project_folder,file_name,file_kind,structure_type,set,agency,place,year,road_or_drain_size,urban_rural,soil,terrain,final_version,dwg_quality,notes
+2025_TUFIDC_Kosgi_CC-road-drain,TCS-01.dwg,drawing,cc_road,prototype,TUFIDC,Kosgi,2025,4.0m,urban,black_cotton,flat,yes,clean_layers,example row - delete

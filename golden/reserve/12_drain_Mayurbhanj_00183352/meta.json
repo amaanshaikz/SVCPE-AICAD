@@ -1,0 +1,27 @@
+{
+ "name": "Construction Of Drain from Rengalbeda Kada bandha to Rengalbeda",
+ "code": "OD/365/3493/120141/388135/00183352",
+ "district": "Mayurbhanj",
+ "block": "Bisoi",
+ "gp": "Badmanada (GP)",
+ "kind": "drain",
+ "lat": "22.076942",
+ "lng": "86.2490136",
+ "sanctioned": "450000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/b0VtRlRDRUtUbUtEOWc4VWN1UDZ1QT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3493/120141/6ae8bafec3952.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793720382.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793720379.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793720381.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793720385.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793720380.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3493/120141/6ae8bc214b7ac.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3493/120141/6ae8bc2154cec.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aec145148baf.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b067a6811c91.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b13aa1ce5df2.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793720843.pdf"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Construction of CC drain from Kaithkola west Primary school to Baya house",
+ "code": "OD/348/3326/116701/395512/00184666",
+ "district": "Bhadrak",
+ "block": "Chandabali",
+ "gp": "Kaithakela (GP)",
+ "kind": "drain",
+ "lat": "20.8487444",
+ "lng": "86.9313457",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/bDVKM0RsNXdmWnFOM0wvY3VkVWg5UT09",
+ "files": {
+  "drawing.jpeg": "https://ppms.odisha.gov.in/upload/drawing/3326/116701/6aeebcd30c908.jpeg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794031963.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794031961.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794031962.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794031965.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794031962.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3326/116701/6aeebcd3257c5.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3326/116701/6aeebcd339afc.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aef0489bec5d.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aefeb0521367.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af018fdf2a71.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794032185.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1794310989.pdf"
+ }
+}

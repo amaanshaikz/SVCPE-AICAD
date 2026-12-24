@@ -1,0 +1,27 @@
+{
+ "name": "Construction of CC road from Titheisahi to Samba Chak, Kuakhol village",
+ "code": "OD/371/3565/121403/382356/00187337",
+ "district": "Sambalpur",
+ "block": "Redhakhol",
+ "gp": "Gadgadbahal (GP)",
+ "kind": "cc_road",
+ "lat": "21.0586205",
+ "lng": "84.1105989",
+ "sanctioned": "300000",
+ "scheme": "SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/WmZHZFhsZmJBUmpZQWFvTmpkQ2kzdz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3565/121403/6b0bcea9517de.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795937824.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795937823.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795937823.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795937826.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795937823.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3565/121403/6b0bcea96190a.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3565/121403/6b0bcea967de9.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1267f9a6117.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1f8cc484fb2.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1f8fc4adfa3.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795938127.pdf"
+ }
+}

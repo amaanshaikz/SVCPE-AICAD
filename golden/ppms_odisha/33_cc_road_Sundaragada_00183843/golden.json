@@ -1,0 +1,201 @@
+{
+ "id": "33_cc_road_Sundaragada_00183843",
+ "kind": "cc_road",
+ "name": "Construction of C.C. Road at Ekma Lalmatia PMGSY road to Sadhu house",
+ "district": "Sundaragada",
+ "block": "Badagan",
+ "gp": "Ekma (GP)",
+ "lat": "22.3151457",
+ "lng": "84.3102566",
+ "sanctioned_inr": "500000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 86.5,
+  "width_m": 3.65,
+  "cc124_mm": 100,
+  "cc136_mm": 100,
+  "cc136_width_m": 3.65,
+  "sand_mm": 75
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/U1pOaTRqZUJpbEdYVEkyNDNZaENBUT09",
+ "inputs": {
+  "text": "Construction of C.C. Road at Ekma Lalmatia PMGSY road to Sadhu house",
+  "place": "Ekma (GP), Badagan, Sundaragada, Odisha",
+  "lat": "22.3151457",
+  "lng": "84.3102566",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 86.5,
+   "width_m": 3.65,
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "cc136_width_m": 3.65,
+   "sand_mm": 75
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.65,
+   "width_src": "estimate",
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "sand_mm": 75,
+   "cutoff_w_mm": 200,
+   "cutoff_d_mm": 200,
+   "cutoff_sand_mm": 75,
+   "conflicts": {
+    "width_m": "drawing 3.05",
+    "cc136_mm": "drawing 75",
+    "sand_mm": "drawing 100",
+    "cutoff_w_mm": "drawing 250"
+   },
+   "note": "drawing looks like a block-level standard sheet; estimate is project-specific"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 86.5,
+     "B": 3.65,
+     "D": 0.075,
+     "qty": 23.679
+    },
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 86.5,
+     "B": 0.2,
+     "D": 0.2,
+     "qty": 6.92
+    }
+   ],
+   "total": [
+    30.599375,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 86.5,
+     "B": 0.2,
+     "D": 0.075,
+     "qty": 2.595
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 86.5,
+     "B": 3.25,
+     "D": 0.075,
+     "qty": 21.084
+    }
+   ],
+   "total": [
+    23.679375,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 86.5,
+     "B": 0.2,
+     "D": 0.2,
+     "qty": 6.92
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 86.5,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 31.573
+    }
+   ],
+   "total": [
+    38.4925,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 2.0,
+     "L": 86.5,
+     "B": 0.2,
+     "D": 0.0,
+     "qty": 34.6
+    }
+   ],
+   "total": [
+    34.6,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 86.5,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 31.573
+    }
+   ],
+   "total": [
+    31.5725,
+    "cum"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

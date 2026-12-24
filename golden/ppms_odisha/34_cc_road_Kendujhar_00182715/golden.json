@@ -1,0 +1,188 @@
+{
+ "id": "34_cc_road_Kendujhar_00182715",
+ "kind": "cc_road",
+ "name": "CONST OF CC ROAD FROM RANIPUR TALASAHI TO GRAMA SALA AT RANIPUR",
+ "district": "Kendujhar",
+ "block": "Jhumpura",
+ "gp": "Baria (GP)",
+ "lat": "21.8480931",
+ "lng": "85.6450423",
+ "sanctioned_inr": "350000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 64.313,
+  "width_m": 3.658,
+  "cc124_mm": 76,
+  "cc136_mm": 101,
+  "cc136_width_m": 3.658,
+  "sand_mm": 101
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/UXFzU3JFRldORWdlb3hTd0xZZnlTQT09",
+ "inputs": {
+  "text": "CONST OF CC ROAD FROM RANIPUR TALASAHI TO GRAMA SALA AT RANIPUR",
+  "place": "Baria (GP), Jhumpura, Kendujhar, Odisha",
+  "lat": "21.8480931",
+  "lng": "85.6450423",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.pdf"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 64.313,
+   "width_m": 3.658,
+   "cc124_mm": 76,
+   "cc136_mm": 101,
+   "cc136_width_m": 3.658,
+   "sand_mm": 101
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.66,
+   "width_src": "estimate 12 ft; drawing 3600",
+   "cc124_mm": 75,
+   "cc136_mm": 100,
+   "sand_mm": 100,
+   "cutoff_w_mm": 300,
+   "cutoff_d_mm": 150,
+   "conflicts": {
+    "cutoff": "drawing 200 x 200, estimate 1.0 ft x 0.5 ft"
+   }
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "cc road",
+     "no": 2.0,
+     "L": 211.0,
+     "B": 1.0,
+     "D": 1.0,
+     "qty": 422.0
+    }
+   ],
+   "total": [
+    422.0,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "cc road cut off",
+     "no": 2.0,
+     "L": 211.0,
+     "B": 1.0,
+     "D": 0.5,
+     "qty": 211.0
+    },
+    {
+     "desc": "base",
+     "no": 1.0,
+     "L": 211.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 696.3
+    }
+   ],
+   "total": [
+    907.3,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303a",
+   "desc": "Cement concrete (1:3:6) with 4 cm. hard granite(Hand Broken) metal",
+   "rows": [
+    {
+     "desc": "cut off",
+     "no": 2.0,
+     "L": 211.0,
+     "B": 1.0,
+     "D": 0.5,
+     "qty": 211.0
+    },
+    {
+     "desc": "base",
+     "no": 1.0,
+     "L": 211.0,
+     "B": 12.0,
+     "D": 0.33,
+     "qty": 835.56
+    }
+   ],
+   "total": [
+    1046.56,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "cc road",
+     "no": 1.0,
+     "L": 211.0,
+     "B": 12.0,
+     "D": 0.25,
+     "qty": 633.0
+    }
+   ],
+   "total": [
+    633.0,
+    "Cft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "cc road",
+     "no": 2.0,
+     "L": 211.0,
+     "B": 0.0,
+     "D": 0.58,
+     "qty": 244.76
+    }
+   ],
+   "total": [
+    244.76,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

@@ -1,0 +1,275 @@
+[
+ {
+  "id": "T1_cc_new",
+  "source": "SVCPE Shadnagar UIDF, drawing 04 section 2 + estimate items 2-9",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 4.0,
+   "top_above_gl_mm": 150,
+   "camber_pct": 0,
+   "layers": [
+    {
+     "name": "M30 PCC pavement",
+     "material": "concrete",
+     "thickness_mm": 150
+    },
+    {
+     "name": "PCC M10",
+     "material": "lean_concrete",
+     "thickness_mm": 75,
+     "extra_width_m": 0.1
+    },
+    {
+     "name": "GSB Grading VI",
+     "material": "granular",
+     "thickness_mm": 150,
+     "extra_width_m": 0.2
+    }
+   ],
+   "shoulder": {
+    "width_m": 0.5,
+    "thickness_mm": 112.5,
+    "name": "Earthen shoulder",
+    "material": "earth"
+   },
+   "joint_spacing_m": 2.0,
+   "longitudinal_joints": 1,
+   "surface_items": [
+    "Vacuum dewatering"
+   ],
+   "length_m": 6429
+  },
+  "expected": {
+   "Excavation for roadway": 6075.41,
+   "GSB Grading VI": 4050.27,
+   "PCC M10": 1976.92,
+   "M30 PCC pavement": 3857.4,
+   "Earthen shoulder": 723.26,
+   "Vacuum dewatering": 25716.0,
+   "Groove cutting - transverse joints": 12856.0,
+   "Groove cutting - longitudinal joints": 6429.0
+  }
+ },
+ {
+  "id": "T1_cc_overlay",
+  "source": "SVCPE Shadnagar UIDF, drawing 04 section 1 + estimate items 1,4-7",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 4.0,
+   "top_above_gl_mm": 150,
+   "dismantle_existing_mm": 150,
+   "existing_base_note": "On existing CC road (sub layer GSB & WMM retained)",
+   "layers": [
+    {
+     "name": "M30 PCC pavement",
+     "material": "concrete",
+     "thickness_mm": 150
+    },
+    {
+     "name": "PCC M10",
+     "material": "lean_concrete",
+     "thickness_mm": 75
+    }
+   ],
+   "shoulder": {
+    "width_m": 0.5,
+    "thickness_mm": 112.5,
+    "name": "Earthen shoulder",
+    "material": "earth"
+   },
+   "joint_spacing_m": 2.0,
+   "longitudinal_joints": 1,
+   "surface_items": [
+    "Vacuum dewatering"
+   ],
+   "length_m": 1065
+  },
+  "expected": {
+   "Dismantling existing pavement": 639.0,
+   "PCC M10": 319.5,
+   "M30 PCC pavement": 639.0,
+   "Vacuum dewatering": 4260.0,
+   "Groove cutting - transverse joints": 2128.0,
+   "Groove cutting - longitudinal joints": 1065.0
+  },
+  "known_differences": [
+   "Drawing shows earthen shoulders but the estimate does not price them for overlay roads"
+  ]
+ },
+ {
+  "id": "T1_bt_widen",
+  "source": "SVCPE Shadnagar UIDF, drawing 04 section 3 + estimate items 12-18, 23",
+  "template": "road_section",
+  "params": {
+   "road_type": "bt",
+   "width_m": 7.5,
+   "top_above_gl_mm": 80,
+   "layers": [
+    {
+     "name": "Bituminous concrete (BC)",
+     "material": "bituminous",
+     "thickness_mm": 30
+    },
+    {
+     "name": "DBM Grade II",
+     "material": "bituminous",
+     "thickness_mm": 50
+    },
+    {
+     "name": "WMM",
+     "material": "granular",
+     "thickness_mm": 225
+    },
+    {
+     "name": "GSB Grading VI",
+     "material": "granular",
+     "thickness_mm": 200
+    }
+   ],
+   "widening": {
+    "existing_width_m": 3.75,
+    "side": "left"
+   },
+   "shoulder": {
+    "width_m": 0.5,
+    "thickness_mm": 50,
+    "name": "Gravel shoulder",
+    "material": "gravel"
+   },
+   "excavation_width_m": 3.75,
+   "excavation_depth_mm": 500,
+   "surface_items": [
+    "Prime coat CSS1 @ 0.70 kg/sqm",
+    "Tack coat RS-1 @ 0.20 kg/sqm"
+   ],
+   "length_m": 530
+  },
+  "expected": {
+   "Excavation for roadway": 993.75,
+   "GSB Grading VI": 795.0,
+   "WMM": 894.38,
+   "DBM Grade II": 198.75,
+   "Bituminous concrete (BC)": 119.25,
+   "Prime coat CSS1 @ 0.70 kg/sqm": 3975.0,
+   "Tack coat RS-1 @ 0.20 kg/sqm": 3975.0,
+   "Gravel shoulder": 26.5
+  }
+ },
+ {
+  "id": "T1_cc_widen",
+  "source": "SVCPE Shadnagar UIDF, drawing 04 section 4 + estimate items 12-13, 19-23",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 7.0,
+   "top_above_gl_mm": 150,
+   "existing_base_note": "Existing CC road (sub layer GSB, WMM & PCC)",
+   "layers": [
+    {
+     "name": "M30 PCC pavement",
+     "material": "concrete",
+     "thickness_mm": 150
+    },
+    {
+     "name": "PCC M10",
+     "material": "lean_concrete",
+     "thickness_mm": 75,
+     "widening_only": true
+    },
+    {
+     "name": "GSB Grading VI",
+     "material": "granular",
+     "thickness_mm": 150,
+     "widening_only": true
+    }
+   ],
+   "widening": {
+    "existing_width_m": 3.75,
+    "side": "left"
+   },
+   "shoulder": {
+    "width_m": 0.5,
+    "thickness_mm": 50,
+    "name": "Gravel shoulder",
+    "material": "gravel"
+   },
+   "excavation_width_m": 3.25,
+   "excavation_depth_mm": 500,
+   "joint_spacing_m": 2.0,
+   "longitudinal_joints": 1,
+   "surface_items": [
+    "Vacuum dewatering"
+   ],
+   "length_m": 280
+  },
+  "expected": {
+   "Excavation for roadway": 455.0,
+   "GSB Grading VI": 136.5,
+   "PCC M10": 68.25,
+   "M30 PCC pavement": 294.0,
+   "Vacuum dewatering": 1960.0,
+   "Groove cutting - longitudinal joints": 280.0,
+   "Gravel shoulder": 14.0
+  },
+  "known_differences": [
+   "Estimate counts 139 transverse grooves for 280 m; the template counts 140 (one every 2.0 m)"
+  ]
+ },
+ {
+  "id": "T2_drain_450",
+  "source": "SVCPE Bodhan TUFIDC, drawing 1 + estimate items 3-11",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 450,
+   "wall_height_mm": 525,
+   "wall_thickness_mm": 230,
+   "wall_name": "PCC M15 side walls",
+   "wall_material": "lean_concrete",
+   "freeboard_mm": 150,
+   "benching_mm": 10,
+   "benching_name": "PCC M15 benching",
+   "base_layers": [
+    {
+     "name": "PCC M15 base slab",
+     "material": "lean_concrete",
+     "thickness_mm": 150
+    },
+    {
+     "name": "PCC M10",
+     "material": "lean_concrete",
+     "thickness_mm": 150
+    },
+    {
+     "name": "HBG stone chips",
+     "material": "stone_chips",
+     "thickness_mm": 150
+    }
+   ],
+   "cover_slab": {
+    "name": "RCC M30 cover slab",
+    "material": "concrete",
+    "thickness_mm": 230,
+    "covered_length_m": 24,
+    "crossings": 4,
+    "steel_kg_per_cum": 120
+   },
+   "length_m": 192,
+   "nominal_name": "0.45 x 0.45 m drain"
+  },
+  "expected": {
+   "Earthwork excavation": 170.35,
+   "HBG stone chips": 26.21,
+   "PCC M10": 26.21,
+   "PCC M15 base slab": 26.21,
+   "PCC M15 benching": 0.86,
+   "PCC M15 side walls": 46.37,
+   "RCC M30 cover slab": 5.02,
+   "HYSD steel for cover slab": 602.4
+  },
+  "known_differences": [
+   "Estimate rounds the slab volume to 5.02 before multiplying by 120 kg/cum"
+  ]
+ }
+]

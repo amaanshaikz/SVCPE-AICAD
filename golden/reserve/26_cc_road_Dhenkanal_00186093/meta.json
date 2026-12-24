@@ -1,0 +1,27 @@
+{
+ "name": "Construction of CC Road to Bateswar Siba Mandira Road",
+ "code": "OD/352/3354/117369/402212/00186093",
+ "district": "Dhenkanal",
+ "block": "Kankada Had",
+ "gp": "Biribolei (GP)",
+ "kind": "cc_road",
+ "lat": "21.1026783",
+ "lng": "85.3100027",
+ "sanctioned": "200000",
+ "scheme": "SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/bmNYK1BkUDVCaXFOdHVCeDdPdDJmUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3354/117369/6af6fd6d5154d.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794572274.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794572273.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794572273.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794572276.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794572273.pdf",
+  "location_map.jpg": "https://ppms.odisha.gov.in/upload/location_map/3354/117369/6af6fd6d5f79b.jpg",
+  "worksite_photo.jpg": "https://ppms.odisha.gov.in/upload/worksite_photo/3354/117369/6af6fd6d68c40.jpg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd3e431d31e.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd48eabde09.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd50d2ac46e.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794572350.pdf"
+ }
+}

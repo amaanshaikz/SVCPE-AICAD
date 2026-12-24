@@ -1,0 +1,199 @@
+{
+ "id": "32_cc_road_Balangir_00184432",
+ "kind": "cc_road",
+ "name": "Construction of CC Road from Jayaram bariha house to gangasagar Bhoi house",
+ "district": "Balangir",
+ "block": "Agalpur",
+ "gp": "Jharnipali (GP)",
+ "lat": "20.9133789",
+ "lng": "83.4138949",
+ "sanctioned_inr": "400000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 73.152,
+  "width_m": 3.658,
+  "cc124_mm": 101,
+  "cc136_mm": 101,
+  "cc136_width_m": 3.2,
+  "sand_mm": 76
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/UldoTE5qS3p0bXlwQWFVRmZuSHB5Zz09",
+ "inputs": {
+  "text": "Construction of CC Road from Jayaram bariha house to gangasagar Bhoi house",
+  "place": "Jharnipali (GP), Agalpur, Balangir, Odisha",
+  "lat": "20.9133789",
+  "lng": "83.4138949",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 73.152,
+   "width_m": 3.658,
+   "cc124_mm": 101,
+   "cc136_mm": 101,
+   "cc136_width_m": 3.2,
+   "sand_mm": 76
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.65,
+   "width_src": "drawing; estimate 12 ft",
+   "inner_w_m": 3.19,
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "sand_mm": 76,
+   "cutoff_w_mm": 230,
+   "cutoff_d_mm": 253,
+   "cutoff_sand_mm": 76,
+   "conflicts": {
+    "cutoff_d_mm": "drawing 330, estimate 0.83 ft",
+    "cutoff_sand_mm": "drawing 100, estimate 0.25 ft"
+   }
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "cutoff",
+     "no": 2.0,
+     "L": 240.0,
+     "B": 0.75,
+     "D": 0.75,
+     "qty": 270.0
+    }
+   ],
+   "total": [
+    270.0,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "cutoff",
+     "no": 2.0,
+     "L": 240.0,
+     "B": 0.75,
+     "D": 0.25,
+     "qty": 90.0
+    },
+    {
+     "desc": "base",
+     "no": 1.0,
+     "L": 240.0,
+     "B": 10.5,
+     "D": 0.25,
+     "qty": 630.0
+    }
+   ],
+   "total": [
+    720.0,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "cutoff",
+     "no": 2.0,
+     "L": 240.0,
+     "B": 0.75,
+     "D": 0.83,
+     "qty": 298.8
+    },
+    {
+     "desc": "base",
+     "no": 1.0,
+     "L": 240.0,
+     "B": 10.5,
+     "D": 0.33,
+     "qty": 831.6
+    }
+   ],
+   "total": [
+    1130.4,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "base",
+     "no": 1.0,
+     "L": 240.0,
+     "B": 12.0,
+     "D": 0.33,
+     "qty": 950.4
+    }
+   ],
+   "total": [
+    950.4,
+    "Cft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "cutoff",
+     "no": 4.0,
+     "L": 240.0,
+     "B": 0.0,
+     "D": 0.83,
+     "qty": 796.8
+    },
+    {
+     "desc": "base",
+     "no": 2.0,
+     "L": 240.0,
+     "B": 0.0,
+     "D": 0.33,
+     "qty": 158.4
+    }
+   ],
+   "total": [
+    955.2,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

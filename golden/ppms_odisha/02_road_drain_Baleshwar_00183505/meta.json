@@ -1,0 +1,27 @@
+{
+ "name": "Const Of CC road with drain from Natapada Gupta Naik house to Balibil",
+ "code": "OD/346/3305/116246/393255/00183505",
+ "district": "Baleshwar",
+ "block": "Nilagiri",
+ "gp": "Matiali (GP)",
+ "kind": "road_drain",
+ "lat": "21.5559717",
+ "lng": "86.6989917",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/WkFuUi92OHFwUjV4V3RLenVYRjlGdz09",
+ "files": {
+  "drawing.jpeg": "https://ppms.odisha.gov.in/upload/drawing/3305/116246/6ae9a101bd64f.jpeg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793696944.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793696942.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793696943.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793696946.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793696943.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3305/116246/6ae9a1086f7ae.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3305/116246/6ae9a10878cb7.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aec09ab6d420.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b113ad8e8feb.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b124aae40750.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793697006.pdf"
+ }
+}

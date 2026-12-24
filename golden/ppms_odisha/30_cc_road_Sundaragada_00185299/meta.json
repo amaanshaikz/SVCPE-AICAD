@@ -1,0 +1,27 @@
+{
+ "name": "Construction of Cement Concrete Road from Bachan House to Santosh House at Salangabahal",
+ "code": "OD/373/3580/121641/384297/00185299",
+ "district": "Sundaragada",
+ "block": "Kuarmunda",
+ "gp": "Salangabahal (GP)",
+ "kind": "cc_road",
+ "lat": "22.3470734",
+ "lng": "84.5111412",
+ "sanctioned": "300000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/WlZsYms0b3VTM0FrcllZRlUrWWRUZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3580/121641/6af8987ef2832.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794680239.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794680238.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794680239.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794680241.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794680239.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3580/121641/6af8a52d57a72.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3580/121641/6af8a52d612af.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b167e890113f.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b167f1e85ad0.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1680343f581.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794680300.pdf"
+ }
+}

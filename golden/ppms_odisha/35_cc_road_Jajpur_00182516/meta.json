@@ -1,0 +1,28 @@
+{
+ "name": "CONSTRUCTION OF CC road From RD ROAD TO SETHI SAHI ROAD",
+ "code": "OD/356/3400/118438/401063/00182516",
+ "district": "Jajpur",
+ "block": "Jajpur",
+ "gp": "Jahanpur (GP)",
+ "kind": "cc_road",
+ "lat": "20.8107033",
+ "lng": "86.309815",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/eGNCNyt6aTYvK3ZvL090V1dZOVU2Zz09",
+ "files": {
+  "drawing.jpg": "https://ppms.odisha.gov.in/upload/drawing/3400/118438/6ae41e2c81b6b.jpg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793338425.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793338424.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793338425.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793338427.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793338424.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3400/118438/6ae42c05e08ac.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3400/118438/6ae42c05e8357.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07d5da5026c.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07d65c147bd.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07dcdf3af3c.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793338636.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1797413875.pdf"
+ }
+}

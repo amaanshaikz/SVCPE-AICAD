@@ -1,0 +1,57 @@
+# SVCPE practice profile (optional, off unless the organisation switches it on).
+# Company practice derived from SVCPE's own golden-set drawings and estimates (Shadnagar UIDF, Bodhan TUFIDC).
+# Every rule here is a WARNING: the engineer may depart with a written reason.
+# Each rule: id, optional `when`, `check` (Python expressions over the facts in guard.py), message, source, reviewed.
+# Set reviewed: true once an SVCPE engineer confirms the rule.
+title: SVCPE practice
+description: SVCPE's usual municipal road and drain practice in Telangana, from its own drawings and estimates.
+
+rules:
+  road_section:
+    - id: lane_width
+      check: width_m >= 3.0
+      message: "SVCPE municipal roads are 4.0 m and wider; this carriageway is under 3.0 m."
+      source: SVCPE golden set
+      reviewed: false
+    - id: cc_m30_150
+      when: road_type == 'cc' and width_m >= 4.0
+      check: top_mm >= 150
+      message: "SVCPE municipal CC roads 4 m and wider use M30 150 mm (Shadnagar UIDF)."
+      source: SVCPE Shadnagar drawing 04
+      reviewed: false
+    - id: cc_lean_base
+      when: road_type == 'cc' and top_material == 'concrete'
+      check: has_lean_base
+      message: "SVCPE lays CC pavements on a PCC M10 levelling course."
+      source: SVCPE Shadnagar drawing 04
+      reviewed: false
+    - id: cc_groove_spacing
+      when: road_type == 'cc' and joint_spacing_m is not None
+      check: joint_spacing_m <= 2.5
+      message: "SVCPE estimates use transverse grooves every 2.0 m."
+      source: SVCPE Shadnagar estimate
+      reviewed: false
+    - id: widening_shoulder
+      when: is_widening
+      check: has_shoulder
+      message: "SVCPE widening sections provide 0.5 m gravel shoulders on both sides."
+      source: SVCPE Shadnagar drawing 04
+      reviewed: false
+
+  rect_drain:
+    - id: wall_150
+      check: wall_thickness_mm >= 150
+      message: "SVCPE drain walls are at least 150 mm (RCC 150, PCC 230)."
+      source: SVCPE Bodhan drawing 1
+      reviewed: false
+    - id: freeboard_150
+      check: freeboard_mm >= 150
+      message: "SVCPE uses 150 mm freeboard."
+      source: SVCPE Bodhan drawing 1
+      reviewed: false
+    - id: crossing_slab_230
+      when: has_cover_slab
+      check: slab_mm >= 230
+      message: "SVCPE cover slabs at road crossings are RCC M30, 230 mm, about 120 kg/cum steel."
+      source: SVCPE Bodhan estimate
+      reviewed: false

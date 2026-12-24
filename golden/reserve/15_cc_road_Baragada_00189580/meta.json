@@ -1,0 +1,27 @@
+{
+ "name": "Const of CC Road on Lastala Harijanpada village at village Lastala",
+ "code": "OD/347/3311/116364/380886/00189580",
+ "district": "Baragada",
+ "block": "Attabira",
+ "gp": "Manapada (GP)",
+ "kind": "cc_road",
+ "lat": "21.3986932",
+ "lng": "83.7073128",
+ "sanctioned": "443021",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/WXR3UkpzZjZsOXVSOGh4c2t4dVk1UT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3311/116364/6b0c5a14ae29e.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1796058372.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1796058371.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1796058372.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1796058374.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1796058372.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3311/116364/6b0c5a14b8886.pdf",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3311/116364/6b0c5a14d7217.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0fae34c64ac.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0fae9e93048.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0fcebb8693a.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1796058519.pdf"
+ }
+}

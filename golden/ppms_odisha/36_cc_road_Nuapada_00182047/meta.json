@@ -1,0 +1,28 @@
+{
+ "name": "Const of CC road from Binopur RD Road to Bhoro Chhatripda",
+ "code": "OD/368/3531/120769/422107/00182047",
+ "district": "Nuapada",
+ "block": "Boden",
+ "gp": "Boden (GP)",
+ "kind": "cc_road",
+ "lat": "20.2496293",
+ "lng": "82.5847596",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/NmdHMGxuR0dCUU81cThRZWFBMTJTdz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3531/120769/6ae2196c90a26.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793239347.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793239345.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793239346.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793239348.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793239346.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3531/120769/6ae2196c9ae76.pdf",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3531/120769/6ae2196ca29f9.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af2f817abf3c.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af2f88f4751f.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af421ef9a86e.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793239462.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796274512.pdf"
+ }
+}

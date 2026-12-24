@@ -1,0 +1,155 @@
+{
+ "id": "01_road_drain_Nuapada_00187046",
+ "kind": "road_drain",
+ "name": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM BAHANGARBASA TO PWD ROAD TIKRAPADA GP",
+ "district": "Nuapada",
+ "block": "Komna",
+ "gp": "Tikrapada (GP)",
+ "lat": "20.5626729",
+ "lng": "82.6815856",
+ "sanctioned_inr": "531521",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "C",
+ "estimate_quality": "good",
+ "tier": "C",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 96.0,
+  "width_m": 3.65,
+  "cc124_mm": 100,
+  "cc136_mm": 100,
+  "cc136_width_m": 3.65,
+  "sand_mm": 150
+ },
+ "note": "drawing is a generic crop shared with #23",
+ "source": "https://ppms.odisha.gov.in/asset-view/YWpTVDRGbmwvNzlLeEIvd0xBUG9oUT09",
+ "inputs": {
+  "text": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM BAHANGARBASA TO PWD ROAD TIKRAPADA GP",
+  "place": "Tikrapada (GP), Komna, Nuapada, Odisha",
+  "lat": "20.5626729",
+  "lng": "82.6815856",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 96.0,
+   "width_m": 3.65,
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "cc136_width_m": 3.65,
+   "sand_mm": 150
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Cut off wall",
+     "no": 2.0,
+     "L": 96.0,
+     "B": 0.3,
+     "D": 0.25,
+     "qty": 14.4
+    }
+   ],
+   "total": [
+    14.4,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Cut off wall",
+     "no": 2.0,
+     "L": 96.0,
+     "B": 0.3,
+     "D": 0.15,
+     "qty": 8.64
+    },
+    {
+     "desc": "CC Road",
+     "no": 1.0,
+     "L": 96.0,
+     "B": 3.05,
+     "D": 0.15,
+     "qty": 43.92
+    }
+   ],
+   "total": [
+    52.56,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Cut off Wall",
+     "no": 2.0,
+     "L": 96.0,
+     "B": 0.3,
+     "D": 0.1,
+     "qty": 5.76
+    },
+    {
+     "desc": "CC Road",
+     "no": 1.0,
+     "L": 96.0,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 35.04
+    }
+   ],
+   "total": [
+    40.8,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "CC Road",
+     "no": 1.0,
+     "L": 96.0,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 35.04
+    }
+   ],
+   "total": [
+    35.04,
+    "cum"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

@@ -1,0 +1,58 @@
+id,ward,location,length_m,width_m,existing,expected_section
+R01,1,yaqub house Anwar house ak colony,100.0,4.0,Damaged CC,cc_overlay
+R02,1,mehboob house to Rasheed house Milienium Town Ship,35.0,4.0,Damaged CC,cc_overlay
+R03,1,Sami house to jabbar house Advocate Colony,105.0,4.0,Damaged CC,cc_overlay
+R04,1,chand pasha House to Mansoor house Islampura Colony,105.0,4.0,Damaged CC,cc_overlay
+R05,1,Siti cable Aleem house to Bharamgari temple Simhapuri Colony,75.0,4.0,Damaged CC,cc_overlay
+R06,2,venkat Reddy house Ibraheem house Officers Colony,200.0,4.0,Gravel,cc_new
+R07,2,Raghavendra swamy temple to playground Raghavendra Colony,100.0,4.0,Gravel,cc_new
+R08,2,sudheer house tgo rameshappa house Noble Park,200.0,4.0,Gravel,cc_new
+R09,2,ramajaneyulu house to subhash hoouse Noble Park,200.0,4.0,Gravel,cc_new
+R10,3,Chattanpally Rd No.01,200.0,4.0,Gravel,cc_new
+R11,3,Chattanpally Rd No.02,90.0,4.0,Gravel,cc_new
+R12,3,Chattanpally Rd No.03,45.0,4.0,Gravel,cc_new
+R13,3,Shimlanagar Rd No.01,100.0,4.0,Gravel,cc_new
+R14,3,Shimlanagar Rd No.02,100.0,4.0,Gravel,cc_new
+R15,3,Mandulolla Colony,100.0,4.0,Gravel,cc_new
+R16,4,gouramma house to Anjaiah House Ram nagar,85.0,4.0,Gravel,cc_new
+R17,4,yaqub house Swamy House ramnagar,100.0,4.0,Gravel,cc_new
+R18,4,Srinu House to Sattaiah House Ram nagar,100.0,4.0,Gravel,cc_new
+R19,4,Giri House to Anganwadi Ram nagar,65.0,4.0,Gravel,cc_new
+R20,4,Bharani checkan center ravi house to Ram nagar,160.0,4.0,Gravel,cc_new
+R21,4,neelamma house to yellaiah house Ram nagar,105.0,4.0,Gravel,cc_new
+R22,5,Solipur,110.0,4.0,Gravel,cc_new
+R23,6,Sudarshan House to Anil house Teachers Colony 1,100.0,4.0,Gravel,cc_new
+R24,6,Ravi yadav house to Sadguna Reddy house Teachers Colony 2,125.0,4.0,Gravel,cc_new
+R25,6,Sridhar house to Ravi nayak house Vijay nagar colony,100.0,4.0,Gravel,cc_new
+R26,6,From Bhramam house to Existing Drain Sai baba colony,100.0,4.0,Gravel,cc_new
+R27,6,P. Prabhakar house to Sharma house Sai baba colony,180.0,4.0,Gravel,cc_new
+R28,6,Sai baba colony,210.0,4.0,Gravel,cc_new
+R29,7,Ramu house to Anil kumar house Eshwar colony,100.0,4.0,Gravel,cc_new
+R30,7,Sampath house to Jackson house Eshwar colony,180.0,4.0,Gravel,cc_new
+R31,7,Kreeda pranganam to Amarnath House Eshwar colony,130.0,4.0,Gravel,cc_new
+R32,7,Anand colony Park to Afsar house Anand colony,160.0,4.0,Gravel,cc_new
+R33,7,Afsar house to Suchi water plant Ayyapa Colony,100.0,4.0,Gravel,cc_new
+R34,7,Shiva open plot to narayana house Tirumala and Hitech colony,250.0,4.0,Gravel,cc_new
+R35,7,arun open plot to ramulu house Tirumala and Hitech colony,100.0,4.0,Gravel,cc_new
+R36,8,Karthik house to Raju house RTC Colony,100.0,4.0,Damaged CC,cc_overlay
+R37,8,oxford School lane Srinivas Colony,80.0,4.0,Damaged CC,cc_overlay
+R38,8,DPS to G. Balraj house Ayyappa Colony,100.0,4.0,Damaged CC,cc_overlay
+R39,8,Hanuman temple to Girni Ayyapa Colony,150.0,4.0,Damaged CC,cc_overlay
+R40,9,Ramasawmy house to Hajipally Road Venkatamma colony,100.0,4.0,Gravel,cc_new
+R41,9,Rice mill to Balrajuv house vijaya nagar,300.0,4.0,Gravel,cc_new
+R42,9,Malika Arjuna,300.0,4.0,Gravel,cc_new
+R43,9,Bagiratha colony,200.0,4.0,Gravel,cc_new
+R44,10,Azeez house to Anawar house paradise colony,220.0,4.0,Gravel,cc_new
+R45,10,Krishan Reddy house to sudheer house paradise colony,155.0,4.0,Gravel,cc_new
+R46,10,vidyuth and alkapuri,130.0,4.0,Gravel,cc_new
+R47,10,ganaga bhavani nilayam house to Dental hospital Gayathri Colony,95.0,4.0,Gravel,cc_new
+R48,10,Ramesh Chary house to Arun house Raghavendra Colony,205.0,4.0,Gravel,cc_new
+R49,10,narendar house to Rajesh house New city colony,230.0,4.0,Gravel,cc_new
+R50,10,Bhaskar house to Ex drain New city colony,34.0,4.0,Gravel,cc_new
+R51,10,raitu colony,145.0,4.0,Gravel,cc_new
+R52,10,Abdul Raheem house to swamy house,250.0,4.0,Gravel,cc_new
+R53,11,Bikshapathi house to Narayana house yadava colony,70.0,4.0,Damaged CC,cc_overlay
+R54,11,Parvathalu house to Laxmamma house padmashali colony,75.0,4.0,Damaged CC,cc_overlay
+R55,11,Puranam Shekar house to Raju house,70.0,4.0,Damaged CC,cc_overlay
+R56,12,sattiah house to Madhu house vivekananda statue,70.0,4.0,Gravel,cc_new
+R57,12,Bhanu House to sai House kurvagiri and Bestagiri,100.0,4.0,Gravel,cc_new

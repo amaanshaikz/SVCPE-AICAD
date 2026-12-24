@@ -1,0 +1,28 @@
+{
+ "name": "Const of CC road from Matias House to AWC Building at Kumjharia 200 mtr",
+ "code": "OD/373/3580/121635/384324/00185316",
+ "district": "Sundaragada",
+ "block": "Kuarmunda",
+ "gp": "Kumjharia (GP)",
+ "kind": "cc_road",
+ "lat": "22.3614306",
+ "lng": "84.74874",
+ "sanctioned": "450000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/TTVwOU0vTk9wTzJ3Q01kcTF4TnpqZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3580/121635/6b08d521131c7.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795742901.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795742900.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795742900.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795742903.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795742900.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3580/121635/6b08d521247f5.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3580/121635/6b08d5212df29.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b11030c1ad1f.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1121378fee1.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1129dc1f583.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795742940.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796875548.pdf"
+ }
+}

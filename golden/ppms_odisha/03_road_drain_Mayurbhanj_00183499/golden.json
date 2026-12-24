@@ -1,0 +1,311 @@
+{
+ "id": "03_road_drain_Mayurbhanj_00183499",
+ "kind": "road_drain",
+ "name": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM SHIKHARKHUNTA BIKASH MOHANT HOUSE TO KATI MOHANTA HOUSE",
+ "district": "Mayurbhanj",
+ "block": "Betanati",
+ "gp": "Mahisasole (GP)",
+ "lat": "21.6201997",
+ "lng": "86.9472686",
+ "sanctioned_inr": "398600",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 47.0,
+  "width_m": 3.6,
+  "cc124_mm": 75,
+  "cc136_mm": 100,
+  "cc136_width_m": 3.2,
+  "sand_mm": 75
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/eW5ubkFadEFqdkZJZGNURVVlZ1B2UT09",
+ "inputs": {
+  "text": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM SHIKHARKHUNTA BIKASH MOHANT HOUSE TO KATI MOHANTA HOUSE",
+  "place": "Mahisasole (GP), Betanati, Mayurbhanj, Odisha",
+  "lat": "21.6201997",
+  "lng": "86.9472686",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 47.0,
+   "width_m": 3.6,
+   "cc124_mm": 75,
+   "cc136_mm": 100,
+   "cc136_width_m": 3.2,
+   "sand_mm": 75
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.5,
+   "width_src": "drawing",
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "cutoff_w_mm": 225,
+   "cutoff_sand_mm": 75,
+   "cutoff_below_gl_mm": 300,
+   "camber_pct": 3,
+   "note": "clean printed CAD section; sand thickness not dimensioned"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Cutoff",
+     "no": 2.0,
+     "L": 47.0,
+     "B": 0.25,
+     "D": 0.125,
+     "qty": 2.938
+    },
+    {
+     "desc": "End cutoff",
+     "no": 2.0,
+     "L": 46.55,
+     "B": 3.2,
+     "D": 0.125,
+     "qty": 37.24
+    },
+    {
+     "desc": "Drain Bed",
+     "no": 1.0,
+     "L": 46.0,
+     "B": 1.05,
+     "D": 0.6,
+     "qty": 28.98
+    }
+   ],
+   "total": [
+    69.1575,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "cut off",
+     "no": 2.0,
+     "L": 47.0,
+     "B": 0.225,
+     "D": 0.05,
+     "qty": 1.058
+    },
+    {
+     "desc": "End Cutoff",
+     "no": 2.0,
+     "L": 3.2,
+     "B": 0.225,
+     "D": 0.05,
+     "qty": 0.072
+    },
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 46.0,
+     "B": 1.05,
+     "D": 0.1,
+     "qty": 4.83
+    },
+    {
+     "desc": "Road bed",
+     "no": 1.0,
+     "L": 46.55,
+     "B": 3.2,
+     "D": 0.075,
+     "qty": 11.172
+    }
+   ],
+   "total": [
+    17.1315,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Cutoff",
+     "no": 2.0,
+     "L": 47.0,
+     "B": 0.225,
+     "D": 0.225,
+     "qty": 4.759
+    },
+    {
+     "desc": "End Cutoff",
+     "no": 2.0,
+     "L": 3.2,
+     "B": 0.225,
+     "D": 0.225,
+     "qty": 0.324
+    },
+    {
+     "desc": "Drain Bed",
+     "no": 1.0,
+     "L": 46.0,
+     "B": 1.05,
+     "D": 0.1,
+     "qty": 4.83
+    },
+    {
+     "desc": "Road bed",
+     "no": 1.0,
+     "L": 46.55,
+     "B": 3.2,
+     "D": 0.1,
+     "qty": 14.896
+    },
+    {
+     "desc": "Drain wall",
+     "no": 2.0,
+     "L": 46.0,
+     "B": 0.25,
+     "D": 0.45,
+     "qty": 10.35
+    }
+   ],
+   "total": [
+    35.15875,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road bed",
+     "no": 1.0,
+     "L": 47.0,
+     "B": 3.6,
+     "D": 0.075,
+     "qty": 12.69
+    },
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 46.0,
+     "B": 0.45,
+     "D": 0.035,
+     "qty": 0.725
+    },
+    {
+     "desc": "Drain wall",
+     "no": 2.0,
+     "L": 46.0,
+     "B": 0.25,
+     "D": 0.025,
+     "qty": 0.575
+    }
+   ],
+   "total": [
+    13.9895,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "cutoff",
+     "no": 4.0,
+     "L": 47.0,
+     "B": 0.0,
+     "D": 0.2,
+     "qty": 37.6
+    },
+    {
+     "desc": "end cutoff",
+     "no": 4.0,
+     "L": 3.2,
+     "B": 0.0,
+     "D": 0.2,
+     "qty": 2.56
+    },
+    {
+     "desc": "Road side",
+     "no": 2.0,
+     "L": 47.0,
+     "B": 0.0,
+     "D": 0.1,
+     "qty": 9.4
+    },
+    {
+     "desc": "Drain wall",
+     "no": 4.0,
+     "L": 46.0,
+     "B": 0.0,
+     "D": 0.45,
+     "qty": 82.8
+    },
+    {
+     "desc": "sides",
+     "no": 4.0,
+     "L": 0.25,
+     "B": 0.0,
+     "D": 0.45,
+     "qty": 0.45
+    }
+   ],
+   "total": [
+    132.81,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "Plastering",
+   "code": "AR1027",
+   "desc": "6mm thick cement Plaster in CM (1:4) over R.C.C. surfaces including chipping (Inside)",
+   "rows": [
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 46.0,
+     "B": 0.0,
+     "D": 0.45,
+     "qty": 41.4
+    }
+   ],
+   "total": [
+    41.4,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

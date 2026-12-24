@@ -1,0 +1,28 @@
+{
+ "name": "CC ROAD FROM TEROHI RD ROAD TO BALIAJODI VILLAGE BALIAJODI",
+ "code": "OD/360/3440/119200/396357/00185886",
+ "district": "Kendrapada",
+ "block": "Pattamundai",
+ "gp": "Bilikana (GP)",
+ "kind": "cc_road",
+ "lat": "20.5166332",
+ "lng": "86.6695843",
+ "sanctioned": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/djJxL3JVd1lPOE9KL3JKNHFuNWdxUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3440/119200/6af5c319619a3.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794491591.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794491590.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794491590.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794491593.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794491590.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3440/119200/6af5c31972555.pdf",
+  "worksite_photo.jpg": "https://ppms.odisha.gov.in/upload/worksite_photo/3440/119200/6af5c3198ed5f.jpg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b03d96aba9ba.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b03d9aa077b2.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b03dc13b2cbb.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794491626.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796306744.pdf"
+ }
+}

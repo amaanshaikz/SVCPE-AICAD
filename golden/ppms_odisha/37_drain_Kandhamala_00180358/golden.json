@@ -1,0 +1,118 @@
+{
+ "id": "37_drain_Kandhamala_00180358",
+ "kind": "drain",
+ "name": "Construction of Drain from Barpadasahi to Bus Stand",
+ "district": "Kandhamala",
+ "block": "Tikabali",
+ "gp": "Tikaballi (GP)",
+ "lat": "20.239868",
+ "lng": "84.3498942",
+ "sanctioned_inr": "400000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 0,
+  "rcc": false
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/TGt1N3phdWNGL0NwbGJBK1gwYlFvQT09",
+ "inputs": {
+  "text": "Construction of Drain from Barpadasahi to Bus Stand",
+  "place": "Tikaballi (GP), Tikabali, Kandhamala, Odisha",
+  "lat": "20.239868",
+  "lng": "84.3498942",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 0,
+   "rcc": false
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "rect_drain_open_mass_concrete",
+   "clear_w_mm": 600,
+   "clear_h_mm": 600,
+   "wall_t_mm": 300,
+   "wall_material": "CC 1:3:6",
+   "coping_cc124_mm": 75,
+   "base_cc136_mm": 100,
+   "sand_mm": 100,
+   "overall_w_mm": 1350,
+   "note": "estimate totals agree with drawing at ~93 m length"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [],
+   "total": [
+    126.225,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [],
+   "total": [
+    12.6225,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303a",
+   "desc": "Cement concrete (1:3:6) with 4 cm. hard granite(Hand Broken) metal",
+   "rows": [],
+   "total": [
+    44.88,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [],
+   "total": [
+    7.0125,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [],
+   "total": [
+    243.1,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

@@ -1,0 +1,210 @@
+{
+ "id": "09_drain_Bhadrak_00184668",
+ "kind": "drain",
+ "name": "Construction of CC drain at Nalagohira Market",
+ "district": "Bhadrak",
+ "block": "Chandabali",
+ "gp": "Nalagohira (GP)",
+ "lat": "20.8351667",
+ "lng": "86.83105",
+ "sanctioned_inr": "335880",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "B",
+ "estimate_quality": "good",
+ "tier": "B",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "cc136_mm": 100,
+  "cc136_width_m": 1.2,
+  "sand_mm": 150,
+  "length_m": 19.5,
+  "rcc_bed_width_m": 0.75,
+  "rcc_bed_mm": 100,
+  "wall_height_m": 1.68,
+  "rcc": true
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/Znp5RXJOUFZ1MXF3am50UXlvOCtCQT09",
+ "inputs": {
+  "text": "Construction of CC drain at Nalagohira Market",
+  "place": "Nalagohira (GP), Chandabali, Bhadrak, Odisha",
+  "lat": "20.8351667",
+  "lng": "86.83105",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.pdf"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "cc136_mm": 100,
+   "cc136_width_m": 1.2,
+   "sand_mm": 150,
+   "length_m": 19.5,
+   "rcc_bed_width_m": 0.75,
+   "rcc_bed_mm": 100,
+   "wall_height_m": 1.68,
+   "rcc": true
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Bed",
+     "no": 1.0,
+     "L": 19.5,
+     "B": 1.5,
+     "D": 2.13,
+     "qty": 62.303
+    }
+   ],
+   "total": [
+    62.3025,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Bed",
+     "no": 1.0,
+     "L": 19.5,
+     "B": 1.3,
+     "D": 0.15,
+     "qty": 3.803
+    }
+   ],
+   "total": [
+    3.8025,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Bed",
+     "no": 1.0,
+     "L": 19.5,
+     "B": 1.2,
+     "D": 0.1,
+     "qty": 2.34
+    }
+   ],
+   "total": [
+    2.34,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0404A",
+   "desc": "Reinforced cement concrete work of M-20 grade with 20mm & down grade size black hard crush",
+   "rows": [
+    {
+     "desc": "Bed",
+     "no": 1.0,
+     "L": 19.5,
+     "B": 0.75,
+     "D": 0.1,
+     "qty": 1.463
+    },
+    {
+     "desc": "Wall",
+     "no": 2.0,
+     "L": 19.5,
+     "B": 0.2,
+     "D": 1.68,
+     "qty": 13.104
+    },
+    {
+     "desc": "Slab",
+     "no": 26.0,
+     "L": 0.75,
+     "B": 1.0,
+     "D": 0.1,
+     "qty": 1.95
+    }
+   ],
+   "total": [
+    16.5165,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0409",
+   "desc": "Supplying, fitting, and placing uncoated HYSD bar reinforcement including labor charges fo",
+   "rows": [],
+   "total": [
+    6.7,
+    "Qntl"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Roof Slab",
+     "no": 26.0,
+     "L": 3.5,
+     "B": 0.0,
+     "D": 0.1,
+     "qty": 9.1
+    }
+   ],
+   "total": [
+    9.1,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 7,
+   "head": "R.C.C. Work",
+   "code": "AR0410f",
+   "desc": "Rigid and smooth centering and shuttering for R.C.C. works including false works and disma",
+   "rows": [
+    {
+     "desc": "RCC WALL",
+     "no": 4.0,
+     "L": 19.5,
+     "B": 0.0,
+     "D": 1.68,
+     "qty": 131.04
+    }
+   ],
+   "total": [
+    131.04,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

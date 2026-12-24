@@ -1,0 +1,28 @@
+{
+ "name": "Construction of CC Road from Petrol Pump to Umadei Mandir",
+ "code": "OD/344/3279/115640/404301/00187265",
+ "district": "Anugola",
+ "block": "Chhendipada",
+ "gp": "Durgapur (GP)",
+ "kind": "cc_road",
+ "lat": "20.9100183",
+ "lng": "84.8843",
+ "sanctioned": "311661",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/d0g1Umd5RkgyR3Q3WTAzV3kyVE9RZz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3279/115640/6afd3abed33c4.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794981118.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794981117.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794981117.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794981120.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794981117.pdf",
+  "location_map.jpg": "https://ppms.odisha.gov.in/upload/location_map/3279/115640/6afd3a6449693.jpg",
+  "worksite_photo.jpg": "https://ppms.odisha.gov.in/upload/worksite_photo/3279/115640/6afd3a64535de.jpg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd54ad04c7b.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd55a6c9e8b.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd562fbfa6b.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794981501.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1795533743.pdf"
+ }
+}

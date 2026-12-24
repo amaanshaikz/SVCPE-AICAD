@@ -1,0 +1,16 @@
+# Local development database: Postgres 16 + pgvector, same schema as Supabase.
+# Production uses Supabase (Mumbai); point DATABASE_URL at it instead.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: svcpe
+      POSTGRES_PASSWORD: svcpe
+      POSTGRES_DB: svcpe
+    ports:
+      - "54329:5432"
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro
+volumes:
+  dbdata:

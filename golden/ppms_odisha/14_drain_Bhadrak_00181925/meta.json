@@ -1,0 +1,28 @@
+{
+ "name": "Const of Drain from Kedarpur Ghadei Sahi Murali Ghadei Land to Rama Pal Land",
+ "code": "OD/348/3323/116635/394791/00181925",
+ "district": "Bhadrak",
+ "block": "Bhadrak",
+ "gp": "Kendarpur (GP)",
+ "kind": "drain",
+ "lat": "21.0285818",
+ "lng": "86.5636661",
+ "sanctioned": "396575",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/VWJTUzVRVjJ0ZjlpZTlJSkw2YkY5Zz09",
+ "files": {
+  "drawing.png": "https://ppms.odisha.gov.in/upload/drawing/3323/116635/6adf7339ee000.png",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793030021.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793030019.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793030020.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793030023.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793030020.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3323/116635/6adf733a038a8.pdf",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3323/116635/6adf733a10f0c.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ae08e523dc32.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ae08e95f38ce.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ae08f63b0355.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793030103.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1793111001.pdf"
+ }
+}

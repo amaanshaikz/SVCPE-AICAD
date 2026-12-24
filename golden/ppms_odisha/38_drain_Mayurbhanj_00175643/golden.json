@@ -1,0 +1,213 @@
+{
+ "id": "38_drain_Mayurbhanj_00175643",
+ "kind": "drain",
+ "name": "Const Of CC drain from shikarkhunta saluku majhi house to bunu marandi house Mahisasole GP",
+ "district": "Mayurbhanj",
+ "block": "Betanati",
+ "gp": "Mahisasole (GP)",
+ "lat": "21.6220722",
+ "lng": "86.9472004",
+ "sanctioned_inr": "300000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "cc136_mm": 100,
+  "cc136_width_m": 1.05,
+  "sand_mm": 100,
+  "length_m": 75.0,
+  "wall_height_m": 0.6,
+  "rcc": false
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/Zll5SU9LQ0VTTXVScSs5ekJHM0FJUT09",
+ "inputs": {
+  "text": "Const Of CC drain from shikarkhunta saluku majhi house to bunu marandi house Mahisasole GP",
+  "place": "Mahisasole (GP), Betanati, Mayurbhanj, Odisha",
+  "lat": "21.6220722",
+  "lng": "86.9472004",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "cc136_mm": 100,
+   "cc136_width_m": 1.05,
+   "sand_mm": 100,
+   "length_m": 75.0,
+   "wall_height_m": 0.6,
+   "rcc": false
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "rect_drain_open_mass_concrete",
+   "clear_w_mm": 550,
+   "wall_t_mm": 250,
+   "wall_h_mm": 600,
+   "base_cc136_mm": 100,
+   "sand_mm": 100,
+   "bed_coat_cc124_mm": 50,
+   "overall_w_mm": 1050,
+   "plaster": "6 mm CM 1:4 inside",
+   "width_src": "estimate",
+   "conflicts": {
+    "overall_w_mm": "drawing 1200",
+    "wall_t_mm": "drawing 300",
+    "clear_w_mm": "drawing 600",
+    "wall_h_mm": "drawing 750 incl. 62.5 wearing coat"
+   }
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and",
+   "rows": [
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 75.0,
+     "B": 1.05,
+     "D": 0.9,
+     "qty": 70.875
+    }
+   ],
+   "total": [
+    70.875,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Drain Bed",
+     "no": 1.0,
+     "L": 75.0,
+     "B": 1.05,
+     "D": 0.1,
+     "qty": 7.875
+    }
+   ],
+   "total": [
+    7.875,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Drain Bed",
+     "no": 1.0,
+     "L": 75.0,
+     "B": 1.05,
+     "D": 0.1,
+     "qty": 7.875
+    },
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 75.0,
+     "B": 0.25,
+     "D": 0.6,
+     "qty": 22.5
+    }
+   ],
+   "total": [
+    30.375,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Bed",
+     "no": 1.0,
+     "L": 75.0,
+     "B": 0.45,
+     "D": 0.05,
+     "qty": 1.688
+    },
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 75.0,
+     "B": 0.25,
+     "D": 0.03,
+     "qty": 1.125
+    }
+   ],
+   "total": [
+    2.8125,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast",
+   "rows": [
+    {
+     "desc": "wall",
+     "no": 4.0,
+     "L": 75.0,
+     "B": 0.0,
+     "D": 0.6,
+     "qty": 180.0
+    }
+   ],
+   "total": [
+    180.0,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "Plastering",
+   "code": "AR1027",
+   "desc": "6mm thick cement Plaster in CM (1:4) over R.C.C. surfaces including chipping (Inside)",
+   "rows": [
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 75.0,
+     "B": 0.0,
+     "D": 0.6,
+     "qty": 90.0
+    }
+   ],
+   "total": [
+    90.0,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

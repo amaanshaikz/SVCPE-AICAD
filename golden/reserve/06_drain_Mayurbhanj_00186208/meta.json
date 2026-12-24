@@ -1,0 +1,27 @@
+{
+ "name": "CONST OF RCC DRAIN WITH COVER SLAB FROM KANDA HOUSE TO SUKURA LAND",
+ "code": "OD/365/3497/120199/391131/00186208",
+ "district": "Mayurbhanj",
+ "block": "Kaptipada",
+ "gp": "Jayantipata-Samil-Jamdiha (GP)",
+ "kind": "drain",
+ "lat": "21.549064",
+ "lng": "86.4540068",
+ "sanctioned": "400000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/YmxjMytsQ2ZPOURpNm1JSlBLbVNDUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3497/120199/6afe91dc02d99.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795187573.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795187571.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795187572.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795187575.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795187572.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3497/120199/6afe91dc1831f.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3497/120199/6afe91dc21b5b.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0415a6e39eb.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b04160a5b71d.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0d51797aeab.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795187691.pdf"
+ }
+}

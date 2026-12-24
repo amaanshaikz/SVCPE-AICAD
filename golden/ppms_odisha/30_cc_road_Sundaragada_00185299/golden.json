@@ -1,0 +1,145 @@
+{
+ "id": "30_cc_road_Sundaragada_00185299",
+ "kind": "cc_road",
+ "name": "Construction of Cement Concrete Road from Bachan House to Santosh House at Salangabahal",
+ "district": "Sundaragada",
+ "block": "Kuarmunda",
+ "gp": "Salangabahal (GP)",
+ "lat": "22.3470734",
+ "lng": "84.5111412",
+ "sanctioned_inr": "300000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "cc136_mm": 300,
+  "cc136_width_m": 0.2
+ },
+ "note": "same template drawing as #29",
+ "source": "https://ppms.odisha.gov.in/asset-view/WlZsYms0b3VTM0FrcllZRlUrWWRUZz09",
+ "inputs": {
+  "text": "Construction of Cement Concrete Road from Bachan House to Santosh House at Salangabahal",
+  "place": "Salangabahal (GP), Kuarmunda, Sundaragada, Odisha",
+  "lat": "22.3470734",
+  "lng": "84.5111412",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "cc136_mm": 300,
+   "cc136_width_m": 0.2
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road_with_cutoff_walls",
+   "width_m": 3.0,
+   "width_src": "assumed same template as #29",
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "sand_mm": 100,
+   "cutoff_w_mm": 225,
+   "cutoff_d_mm": 300,
+   "shoulder_earth_mm": 200,
+   "note": "same template drawing as #29"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "CC Side cutoff",
+     "no": 2.0,
+     "L": 63.0,
+     "B": 0.2,
+     "D": 0.15,
+     "qty": 3.78
+    }
+   ],
+   "total": [
+    3.78,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [],
+   "total": [
+    17.955,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Side cutoff wall",
+     "no": 2.0,
+     "L": 63.0,
+     "B": 0.2,
+     "D": 0.3,
+     "qty": 7.56
+    }
+   ],
+   "total": [
+    24.255,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [],
+   "total": [
+    18.25425,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "CC Side cutoff",
+     "no": 2.0,
+     "L": 63.0,
+     "B": 0.0,
+     "D": 0.35,
+     "qty": 44.1
+    }
+   ],
+   "total": [
+    44.1,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

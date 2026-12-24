@@ -1,0 +1,28 @@
+{
+ "name": "Construction of drain and guardwall from Rajasahi RD road Mango tree chhaka to Kadamba Tree chhaka at Rajasahi, Salabani",
+ "code": "OD/346/3305/116245/393130/00183506",
+ "district": "Baleshwar",
+ "block": "Nilagiri",
+ "gp": "Mahisapata (GP)",
+ "kind": "drain",
+ "lat": "21.5262254",
+ "lng": "86.7566738",
+ "sanctioned": "500000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/bVc0YXBrUVlJdGVZOWRva0xZaCszUT09",
+ "files": {
+  "drawing.png": "https://ppms.odisha.gov.in/upload/drawing/3305/116245/6ae99025572c9.png",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793696914.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793696912.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793696913.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793696916.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793696913.pdf",
+  "location_map.jpg": "https://ppms.odisha.gov.in/upload/location_map/3305/116245/6ae990255d7e7.jpg",
+  "worksite_photo.jpg": "https://ppms.odisha.gov.in/upload/worksite_photo/3305/116245/6ae9902565bc0.jpg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aeec5cca08fd.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aeec65f03cf2.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b03ef6ac9b2c.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793696974.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796967197.pdf"
+ }
+}

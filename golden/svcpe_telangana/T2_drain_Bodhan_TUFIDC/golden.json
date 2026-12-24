@@ -1,0 +1,176 @@
+{
+ "id": "T2_drain_Bodhan_TUFIDC",
+ "kind": "drain",
+ "name": "Construction of Storm water Drains and Culverts (Ward 1: H/o Nagesh, Linemen to near B.Ed. College), 192 m",
+ "district": "Nizamabad",
+ "block": "Bodhan Municipality (inferred)",
+ "gp": "Ward 1",
+ "lat": "18.66",
+ "lng": "77.89",
+ "sanctioned_inr": "1000000",
+ "scheme": "TUFIDC",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 0,
+ "params_auto": {},
+ "note": "SVCPE client file. The estimate does not name the town; Bodhan comes from the drawing's file path (Bodhan TUFIDC W1-W12). lat/lng is the town centre.",
+ "source": "client file: EST-SWD-07122026.pdf (SVCPE, SoR 2026-27, drawing dated 18/11/2026)",
+ "in_golden_set": true,
+ "inputs": {
+  "text": "Construction of Storm water Drains and Culverts (Ward 1: H/o Nagesh, Linemen to near B.Ed. College), 192 m",
+  "place": "Ward 1, Bodhan Municipality (inferred), Nizamabad district, Telangana",
+  "lat": "18.66",
+  "lng": "77.89",
+  "lat_lng_note": "approx. town centre",
+  "existing": "19 m of old rubble-masonry drain to dismantle; 4 road crossings",
+  "photos": [],
+  "location_map": null,
+  "survey": null
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf",
+   "drawing.png"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {},
+  "params_verified": {
+   "structure": "rect_drain_open_pcc",
+   "clear_w_mm": 450,
+   "clear_h_mm": 450,
+   "wall_t_mm": 230,
+   "wall_h_m": "0.45-0.60 (estimate uses 0.53)",
+   "wall_material": "PCC M15",
+   "freeboard_mm": 150,
+   "base_pcc_m15_mm": 150,
+   "pcc_m10_mm": 150,
+   "hbg_chips_mm": 150,
+   "benching": "PCC M15, 10 mm V-benching",
+   "overall_w_mm": 910,
+   "excavation_depth_mm": 975,
+   "length_m": 192,
+   "road_crossings": {
+    "count": 4,
+    "length_m": 6.0,
+    "cover_slab": "RCC M30 230 mm x 0.91 m",
+    "steel_kg_per_cum": 120
+   },
+   "sor": "Telangana SoR 2026-27",
+   "works_cost_inr": 773491.16,
+   "total_cost_inr": 1000000,
+   "conflicts": {}
+  },
+  "status": "verified from SVCPE drawing 1 + estimate; engineer sign-off pending"
+ },
+ "items": [
+  {
+   "code": "RBR-STCL-7",
+   "desc": "Dismantling existing rubble stone masonry drain",
+   "qty": 3.85,
+   "unit": "Cum",
+   "rate": 699.9,
+   "amount": 2694.62,
+   "no": 1
+  },
+  {
+   "code": "RBR-STCL-5",
+   "desc": "Dismantling existing CC M15/M20",
+   "qty": 1.28,
+   "unit": "Cum",
+   "rate": 1082.74,
+   "amount": 1385.91,
+   "no": 2
+  },
+  {
+   "code": "RBR-FNDN-1-(I-B-i)",
+   "desc": "Excavation by machine, 70%",
+   "qty": 119.25,
+   "unit": "Cum",
+   "rate": 144.06,
+   "amount": 17179.16,
+   "no": 3
+  },
+  {
+   "code": "RBR-FNDN-1-(I-A-i)",
+   "desc": "Excavation by hand, 30%",
+   "qty": 51.11,
+   "unit": "Cum",
+   "rate": 334.98,
+   "amount": 17120.83,
+   "no": 4
+  },
+  {
+   "code": "BLD-CSTN-2-8(16)",
+   "desc": "HBG stone chips 2.36 mm below PCC",
+   "qty": 26.21,
+   "unit": "Cum",
+   "rate": 2007.73,
+   "amount": 52622.6,
+   "no": 5
+  },
+  {
+   "code": "RBR-FNDN-4 I(i)",
+   "desc": "PCC M10 below base slab",
+   "qty": 26.21,
+   "unit": "Cum",
+   "rate": 5612.92,
+   "amount": 147114.63,
+   "no": 6
+  },
+  {
+   "code": "RBR-FNDN-4 II(iii)",
+   "desc": "PCC M15 base slab",
+   "qty": 26.21,
+   "unit": "Cum",
+   "rate": 5757.61,
+   "amount": 150906.96,
+   "no": 7
+  },
+  {
+   "code": "RBR-FNDN-4 II(iii)",
+   "desc": "PCC M15 benching",
+   "qty": 0.86,
+   "unit": "Cum",
+   "rate": 5536.16,
+   "amount": 4761.1,
+   "no": 8
+  },
+  {
+   "code": "RBR-FNDN-4 II(iii)",
+   "desc": "PCC M15 side walls",
+   "qty": 46.37,
+   "unit": "Cum",
+   "rate": 6089.78,
+   "amount": 282383.1,
+   "no": 9
+  },
+  {
+   "code": "RBR-FNDN-4G",
+   "desc": "RCC M30 cover slab at road crossings",
+   "qty": 5.02,
+   "unit": "Cum",
+   "rate": 7836.9,
+   "amount": 39341.24,
+   "no": 10
+  },
+  {
+   "code": "BLD-CSTN-4-1-(34)",
+   "desc": "HYSD steel @120 kg/cum of slab",
+   "qty": 602.4,
+   "unit": "Kg",
+   "rate": 87.51,
+   "amount": 52716.02,
+   "no": 11
+  },
+  {
+   "code": "NS",
+   "desc": "Carting dismantled + 50% excavated earth",
+   "qty": 64.76,
+   "unit": "Cum",
+   "rate": 81.3,
+   "amount": 5264.99,
+   "no": 12
+  }
+ ]
+}

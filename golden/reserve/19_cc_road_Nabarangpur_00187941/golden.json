@@ -1,0 +1,183 @@
+{
+ "id": "19_cc_road_Nabarangpur_00187941",
+ "kind": "cc_road",
+ "name": "CONST OF CC ROAD AT DUKHUGUDA SCHOOL TO HARIJAN SAHI UNDER KONGRA",
+ "district": "Nabarangpur",
+ "block": "Tentulikhunti",
+ "gp": "Kangra (GP)",
+ "lat": "19.3150567",
+ "lng": "82.6205025",
+ "sanctioned_inr": "400000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "B",
+ "estimate_quality": "good",
+ "tier": "B",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 90.0,
+  "width_m": 3.65,
+  "cc124_mm": 75,
+  "cc136_mm": 100,
+  "cc136_width_m": 3.65,
+  "sand_mm": 100
+ },
+ "note": "same sketch reused in #20",
+ "source": "https://ppms.odisha.gov.in/asset-view/SDRuZjFiOUZuZW1kN0JFbTk5S3g1Zz09",
+ "inputs": {
+  "text": "CONST OF CC ROAD AT DUKHUGUDA SCHOOL TO HARIJAN SAHI UNDER KONGRA",
+  "place": "Kangra (GP), Tentulikhunti, Nabarangpur, Odisha",
+  "lat": "19.3150567",
+  "lng": "82.6205025",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 90.0,
+   "width_m": 3.65,
+   "cc124_mm": 75,
+   "cc136_mm": 100,
+   "cc136_width_m": 3.65,
+   "sand_mm": 100
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Cutoff",
+     "no": 2.0,
+     "L": 90.0,
+     "B": 0.15,
+     "D": 0.1,
+     "qty": 2.7
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 90.0,
+     "B": 3.35,
+     "D": 0.1,
+     "qty": 30.15
+    }
+   ],
+   "total": [
+    32.85,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Cutoff",
+     "no": 2.0,
+     "L": 90.0,
+     "B": 0.15,
+     "D": 0.05,
+     "qty": 1.35
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 90.0,
+     "B": 3.35,
+     "D": 0.1,
+     "qty": 30.15
+    }
+   ],
+   "total": [
+    31.5,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Cutoff",
+     "no": 2.0,
+     "L": 90.0,
+     "B": 0.15,
+     "D": 0.05,
+     "qty": 1.35
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 90.0,
+     "B": 3.65,
+     "D": 0.1,
+     "qty": 32.85
+    }
+   ],
+   "total": [
+    34.2,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 90.0,
+     "B": 0.0,
+     "D": 0.175,
+     "qty": 31.5
+    }
+   ],
+   "total": [
+    31.5,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 90.0,
+     "B": 3.65,
+     "D": 0.075,
+     "qty": 24.638
+    }
+   ],
+   "total": [
+    24.6375,
+    "cum"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

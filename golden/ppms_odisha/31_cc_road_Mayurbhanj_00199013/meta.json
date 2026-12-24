@@ -1,0 +1,27 @@
+{
+ "name": "Const. of CC road from Asanabani to College Road Nuagan GP",
+ "code": "OD/365/3512/120415/391007/00199013",
+ "district": "Mayurbhanj",
+ "block": "Udala",
+ "gp": "Nuagaon (GP)",
+ "kind": "cc_road",
+ "lat": "21.6583772",
+ "lng": "86.502581",
+ "sanctioned": "200000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/ZmQzRGk2d1U1TWdlaFdrT2J0enJrQT09",
+ "files": {
+  "drawing.jpg": "https://ppms.odisha.gov.in/upload/drawing/3512/120415/6b20e0aca1f2a.jpg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1797320196.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1797320194.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1797320195.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1797320198.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1797320195.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3512/120415/6b20eb2eee4e2.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3512/120415/6b20eb2f05346.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b239fb9d4c35.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b23a2aad00a3.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b23a3453f1e0.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1797320255.pdf"
+ }
+}

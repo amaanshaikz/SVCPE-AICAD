@@ -1,0 +1,28 @@
+{
+ "name": "CONST OF CC DRAIN FROM MAUSIMI BEHERA HOUSE TO AJAY MOHANTA HOUSE AT ASANBANI FACTORY SAHI",
+ "code": "OD/365/3492/120134/387678/00174227",
+ "district": "Mayurbhanj",
+ "block": "Bijatala",
+ "gp": "Khanta (GP)",
+ "kind": "drain",
+ "lat": "22.2509351",
+ "lng": "86.1943647",
+ "sanctioned": "450000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/SEZPMVIxNjdKenE0c1c1WVBpVE4rdz09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/6ab7ad104a4f8.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1790422616.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1790422614.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1790422615.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1790422618.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1790422615.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/6ab7ad105d6be.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/6ab7ad106be64.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6acb198af2349.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6acb1e7b59584.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aeec15b648b7.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1790422704.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796712222.pdf"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Construction Of CC Road and Drain front Arjunbilla Masalkata sahi mania House to Naya Hansdah house",
+ "code": "OD/365/3493/120140/388139/00180519",
+ "district": "Mayurbhanj",
+ "block": "Bisoi",
+ "gp": "Asana (GP)",
+ "kind": "road_drain",
+ "lat": "22.09682",
+ "lng": "86.2565583",
+ "sanctioned": "500000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/WWJvS2xvTHdpUlNMeHp2ckdFeXRZZz09",
+ "files": {
+  "drawing.jpeg": "https://ppms.odisha.gov.in/upload/drawing/3493/120140/6ad8826b00a72.jpeg",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1792576138.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1792576136.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1792576137.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1792576140.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1792576137.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3493/120140/6ad88ce6d0431.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3493/120140/6ad88ce6dc91b.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6ae5ca60b9ae7.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aec189864e30.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b165214442c8.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1792576818.pdf"
+ }
+}

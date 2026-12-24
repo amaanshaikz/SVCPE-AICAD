@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "02_road_drain_Baleshwar_00183505",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.048,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 200.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 400.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 50.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 35.05
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "03_road_drain_Mayurbhanj_00183499",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.5,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 3.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 300.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 75.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 47.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "04_road_drain_Mayurbhanj_00180519",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.65,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 150.0,
+   "camber_pct": 3.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 225.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 75.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": {
+    "width_m": 0.6,
+    "thickness_mm": 100.0,
+    "name": "Earth filling",
+    "material": "earth"
+   },
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 67.06
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "11_drain_Baleshwar_00183506",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 610.0,
+   "wall_height_mm": 610.0,
+   "wall_thickness_mm": 152.0,
+   "wall_name": "RCC M20 walls",
+   "wall_material": "concrete",
+   "base_layers": [
+    {
+     "name": "RCC M20 base",
+     "material": "concrete",
+     "thickness_mm": 76.0,
+     "extra_width_m": 0.0
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0
+    }
+   ],
+   "top_above_gl_mm": 0.0,
+   "freeboard_mm": 0.0,
+   "benching_mm": 0.0,
+   "benching_name": "PCC M15 benching",
+   "coping": null,
+   "bed_coat": null,
+   "plaster": null,
+   "rebar": null,
+   "cover_slab": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "length_m": 103.63,
+   "nominal_name": null
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "14_drain_Bhadrak_00181925",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 800.0,
+   "wall_height_mm": 700.0,
+   "wall_thickness_mm": 150.0,
+   "wall_name": "RCC M20 walls",
+   "wall_material": "concrete",
+   "base_layers": [
+    {
+     "name": "RCC M20 base slab",
+     "material": "concrete",
+     "thickness_mm": 150.0,
+     "extra_width_m": 0.0
+    },
+    {
+     "name": "Concrete blinding",
+     "material": "lean_concrete",
+     "thickness_mm": 50.0,
+     "extra_width_m": 0.0
+    }
+   ],
+   "top_above_gl_mm": 0.0,
+   "freeboard_mm": 0.0,
+   "benching_mm": 0.0,
+   "benching_name": "PCC M15 benching",
+   "coping": null,
+   "bed_coat": null,
+   "plaster": null,
+   "rebar": {
+    "bar": "Y10",
+    "spacing_mm": 300.0,
+    "cover_mm": 40.0
+   },
+   "cover_slab": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "length_m": 105.0,
+   "nominal_name": null
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "16_cc_road_Baleshwar_00188950",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.0,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 200.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 50.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 28.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "17_cc_road_Kataka_00188229",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.66,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 50.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": null,
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 50.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "21_cc_road_Puri_00187896",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 2.74,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 204.0,
+   "camber_pct": 0.0,
+   "cutoff": null,
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 50.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "22_cc_road_Puri_00187637",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 2.74,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 102.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 204.0,
+   "camber_pct": 0.0,
+   "cutoff": null,
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 100.0
+  },
+  "length_from_estimate": false
+ },
+ {
+  "id": "24_cc_road_Sambalpur_00187337",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.6,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 175.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 150.0,
+    "depth_mm": 150.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 0.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 100.0
+  },
+  "length_from_estimate": false
+ },
+ {
+  "id": "29_cc_road_Sundaragada_00185316",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.0,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 300.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 0.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": {
+    "width_m": 0.3,
+    "thickness_mm": 200.0,
+    "name": "Earth filling",
+    "material": "earth"
+   },
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 90.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "30_cc_road_Sundaragada_00185299",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.0,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 300.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 0.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": {
+    "width_m": 0.3,
+    "thickness_mm": 200.0,
+    "name": "Earth filling",
+    "material": "earth"
+   },
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 63.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "31_cc_road_Mayurbhanj_00199013",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.65,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 175.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 250.0,
+    "depth_mm": 250.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 50.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 38.0
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "32_cc_road_Balangir_00184432",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.65,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 76.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 230.0,
+    "depth_mm": 253.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 76.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 73.15
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "33_cc_road_Sundaragada_00183843",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.65,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 200.0,
+    "depth_mm": 200.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 75.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 86.5
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "34_cc_road_Kendujhar_00182715",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.66,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 175.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 300.0,
+    "depth_mm": 150.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 0.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 64.31
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "35_cc_road_Jajpur_00182516",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.05,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 3.0,
+   "cutoff": {
+    "width_mm": 225.0,
+    "depth_mm": 200.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 0.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": {
+    "width_m": 0.3,
+    "thickness_mm": 200.0,
+    "name": "Earth filling",
+    "material": "earth"
+   },
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 56.2
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "36_cc_road_Nuapada_00182047",
+  "template": "road_section",
+  "params": {
+   "road_type": "cc",
+   "width_m": 3.05,
+   "layers": [
+    {
+     "name": "CC 1:2:4",
+     "material": "concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "CC 1:3:6",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": false,
+     "widening_only": false
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 75.0,
+     "extra_width_m": 0.0,
+     "between_cutoffs": true,
+     "widening_only": false
+    }
+   ],
+   "top_above_gl_mm": 200.0,
+   "camber_pct": 0.0,
+   "cutoff": {
+    "width_mm": 200.0,
+    "depth_mm": 150.0,
+    "name": "CC 1:3:6 cutoff wall",
+    "material": "lean_concrete",
+    "bed_mm": 65.0,
+    "bed_name": "Sand bed under cutoff",
+    "bed_material": "sand"
+   },
+   "shoulder": null,
+   "widening": null,
+   "dismantle_existing_mm": 0.0,
+   "existing_base_note": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "joint_spacing_m": null,
+   "longitudinal_joints": 0,
+   "surface_items": [],
+   "length_m": 64.3
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "37_drain_Kandhamala_00180358",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 600.0,
+   "wall_height_mm": 600.0,
+   "wall_thickness_mm": 300.0,
+   "wall_name": "CC 1:3:6 walls",
+   "wall_material": "lean_concrete",
+   "base_layers": [
+    {
+     "name": "CC 1:3:6 base",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.15
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.15
+    }
+   ],
+   "top_above_gl_mm": 0.0,
+   "freeboard_mm": 0.0,
+   "benching_mm": 0.0,
+   "benching_name": "PCC M15 benching",
+   "coping": {
+    "name": "CC 1:2:4 coping",
+    "material": "concrete",
+    "thickness_mm": 75.0
+   },
+   "bed_coat": null,
+   "plaster": null,
+   "rebar": null,
+   "cover_slab": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "length_m": 100.0,
+   "nominal_name": null
+  },
+  "length_from_estimate": false
+ },
+ {
+  "id": "38_drain_Mayurbhanj_00175643",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 550.0,
+   "wall_height_mm": 600.0,
+   "wall_thickness_mm": 250.0,
+   "wall_name": "CC 1:3:6 walls",
+   "wall_material": "lean_concrete",
+   "base_layers": [
+    {
+     "name": "CC 1:3:6 base",
+     "material": "lean_concrete",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 100.0,
+     "extra_width_m": 0.0
+    }
+   ],
+   "top_above_gl_mm": 0.0,
+   "freeboard_mm": 0.0,
+   "benching_mm": 0.0,
+   "benching_name": "PCC M15 benching",
+   "coping": null,
+   "bed_coat": {
+    "name": "CC 1:2:4 wearing coat on bed",
+    "material": "concrete",
+    "thickness_mm": 50.0
+   },
+   "plaster": {
+    "name": "6 mm CM 1:4 plaster",
+    "faces": "inner"
+   },
+   "rebar": null,
+   "cover_slab": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "length_m": 75.0,
+   "nominal_name": null
+  },
+  "length_from_estimate": true
+ },
+ {
+  "id": "39_drain_Mayurbhanj_00174227",
+  "template": "rect_drain",
+  "params": {
+   "clear_width_mm": 610.0,
+   "wall_height_mm": 610.0,
+   "wall_thickness_mm": 305.0,
+   "wall_name": "CC 1:3:6 walls",
+   "wall_material": "lean_concrete",
+   "base_layers": [
+    {
+     "name": "CC 1:3:6 base",
+     "material": "lean_concrete",
+     "thickness_mm": 152.0,
+     "extra_width_m": 0.0
+    },
+    {
+     "name": "Sand filling",
+     "material": "sand",
+     "thickness_mm": 152.0,
+     "extra_width_m": 0.0
+    }
+   ],
+   "top_above_gl_mm": 0.0,
+   "freeboard_mm": 0.0,
+   "benching_mm": 0.0,
+   "benching_name": "PCC M15 benching",
+   "coping": null,
+   "bed_coat": {
+    "name": "CC 1:2:4 wearing coat on bed",
+    "material": "concrete",
+    "thickness_mm": 50.0
+   },
+   "plaster": {
+    "name": "12 mm CM 1:6 plaster",
+    "faces": "inner"
+   },
+   "rebar": null,
+   "cover_slab": null,
+   "excavation_width_m": null,
+   "excavation_depth_mm": null,
+   "length_m": 88.39,
+   "nominal_name": null
+  },
+  "length_from_estimate": true
+ }
+]

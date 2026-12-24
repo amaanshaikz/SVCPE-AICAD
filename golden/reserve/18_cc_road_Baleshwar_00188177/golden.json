@@ -1,0 +1,159 @@
+{
+ "id": "18_cc_road_Baleshwar_00188177",
+ "kind": "cc_road",
+ "name": "CONSTRUCTION OF CC ROAD FROM BARENDRA NAYAK CHHAK CC ROAD TO HARIJAN SAHI AT MAHESPUR",
+ "district": "Baleshwar",
+ "block": "Bhograi",
+ "gp": "Maheshpur (GP)",
+ "lat": "21.6789249",
+ "lng": "87.3878016",
+ "sanctioned_inr": "500000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "poor",
+ "tier": "C",
+ "photos": 4,
+ "params_auto": {
+  "units": "feet",
+  "length_m": 86.868,
+  "width_m": 3.048,
+  "cc124_mm": 101,
+  "cc136_mm": 101,
+  "cc136_width_m": 3.048,
+  "sand_mm": 101
+ },
+ "note": "estimate rows copy identical dims across items - check",
+ "source": "https://ppms.odisha.gov.in/asset-view/R3BpUHJJdEwwazZUNWN5QWErc29EZz09",
+ "inputs": {
+  "text": "CONSTRUCTION OF CC ROAD FROM BARENDRA NAYAK CHHAK CC ROAD TO HARIJAN SAHI AT MAHESPUR",
+  "place": "Maheshpur (GP), Bhograi, Baleshwar, Odisha",
+  "lat": "21.6789249",
+  "lng": "87.3878016",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "feet",
+   "length_m": 86.868,
+   "width_m": 3.048,
+   "cc124_mm": 101,
+   "cc136_mm": 101,
+   "cc136_width_m": 3.048,
+   "sand_mm": 101
+  },
+  "status": "auto-extracted, needs engineer check"
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Base",
+     "no": 1.0,
+     "L": 285.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 940.5
+    }
+   ],
+   "total": [
+    940.5,
+    "Cft"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Base",
+     "no": 1.0,
+     "L": 285.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 940.5
+    }
+   ],
+   "total": [
+    940.5,
+    "Cft"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Base",
+     "no": 1.0,
+     "L": 285.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 940.5
+    }
+   ],
+   "total": [
+    940.5,
+    "Cft"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Base",
+     "no": 1.0,
+     "L": 285.0,
+     "B": 10.0,
+     "D": 0.33,
+     "qty": 940.5
+    }
+   ],
+   "total": [
+    940.5,
+    "Cft"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Base",
+     "no": 1.0,
+     "L": 285.0,
+     "B": 10.0,
+     "D": 0.66,
+     "qty": 1881.0
+    }
+   ],
+   "total": [
+    1881.0,
+    "Sft"
+   ]
+  }
+ ],
+ "in_golden_set": false
+}

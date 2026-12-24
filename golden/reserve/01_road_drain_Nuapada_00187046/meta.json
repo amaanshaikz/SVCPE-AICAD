@@ -1,0 +1,27 @@
+{
+ "name": "CONSTRUCTION OF CC ROAD WITH DRAIN FROM BAHANGARBASA TO PWD ROAD TIKRAPADA GP",
+ "code": "OD/368/3533/120825/421890/00187046",
+ "district": "Nuapada",
+ "block": "Komna",
+ "gp": "Tikrapada (GP)",
+ "kind": "road_drain",
+ "lat": "20.5626729",
+ "lng": "82.6815856",
+ "sanctioned": "531521",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/YWpTVDRGbmwvNzlLeEIvd0xBUG9oUT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3533/120825/6b0647f282f0c.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795575078.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795575077.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795575078.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795575080.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795575077.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3533/120825/6b0647f29af4c.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3533/120825/6b0647f2a2cbd.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b068b66c95c0.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07f4c81c1cf.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0a61630a99b.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795577850.pdf"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "21_cc_road_Puri_00187896",
+ "kind": "cc_road",
+ "name": "DEV OF CC ROAD FROM TARINI CHHAKA TO PRASAN PARIDA HOUSE AT BELAPADA",
+ "district": "Puri",
+ "block": "Delanga",
+ "gp": "Muninda (GP)",
+ "lat": "20.0405249",
+ "lng": "85.7165856",
+ "sanctioned_inr": "200077",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 50.0,
+  "width_m": 13.0,
+  "cc124_mm": 250,
+  "cc136_mm": 330,
+  "cc136_width_m": 13.0
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/RWNMbWNEaC9PeEJUSmNmUm5sdnhpQT09",
+ "inputs": {
+  "text": "DEV OF CC ROAD FROM TARINI CHHAKA TO PRASAN PARIDA HOUSE AT BELAPADA",
+  "place": "Muninda (GP), Delanga, Puri, Odisha",
+  "lat": "20.0405249",
+  "lng": "85.7165856",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 50.0,
+   "width_m": 13.0,
+   "cc124_mm": 250,
+   "cc136_mm": 330,
+   "cc136_width_m": 13.0
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road",
+   "width_m": 2.74,
+   "width_src": "drawing 9 ft",
+   "cc124_mm": 102,
+   "cc136_mm": 102,
+   "sand_mm": 102,
+   "shoulder": "side berm + earth filling"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 30.0,
+     "B": 14.0,
+     "D": 0.33,
+     "qty": 3.922
+    },
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 13.0,
+     "D": 0.33,
+     "qty": 6.07
+    },
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 12.0,
+     "D": 0.33,
+     "qty": 5.603
+    }
+   ],
+   "total": [
+    15.59613,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 30.0,
+     "B": 14.0,
+     "D": 0.25,
+     "qty": 2.972
+    },
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 13.0,
+     "D": 0.25,
+     "qty": 4.599
+    },
+    {
+     "desc": "ROAD",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 12.0,
+     "D": 0.25,
+     "qty": 4.245
+    }
+   ],
+   "total": [
+    11.81525,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "ROAD",
+     "no": 2.0,
+     "L": 30.0,
+     "B": 1.0,
+     "D": 0.583,
+     "qty": 3.25
+    },
+    {
+     "desc": "ROAD",
+     "no": 2.0,
+     "L": 50.0,
+     "B": 1.0,
+     "D": 0.583,
+     "qty": 5.416
+    },
+    {
+     "desc": "ROAD",
+     "no": 2.0,
+     "L": 50.0,
+     "B": 1.0,
+     "D": 0.583,
+     "qty": 5.416
+    }
+   ],
+   "total": [
+    14.081782,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

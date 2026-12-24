@@ -1,0 +1,112 @@
+{
+ "id": "22_cc_road_Puri_00187637",
+ "kind": "cc_road",
+ "name": "CONSTRUCTION OF CC ROAD AT GOPINATHAPUR DHANESWAR NAYAK HOUSE TO KALIA NAYAK HOUSE",
+ "district": "Puri",
+ "block": "Delanga",
+ "gp": "Godiputmatiapada (GP)",
+ "lat": "20.1493671",
+ "lng": "85.6988618",
+ "sanctioned_inr": "120000",
+ "scheme": "6th SFC Devolution of Fund",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre"
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/bCs0eVNuQjZXU24xM0d2dWVHUmVrdz09",
+ "inputs": {
+  "text": "CONSTRUCTION OF CC ROAD AT GOPINATHAPUR DHANESWAR NAYAK HOUSE TO KALIA NAYAK HOUSE",
+  "place": "Godiputmatiapada (GP), Delanga, Puri, Odisha",
+  "lat": "20.1493671",
+  "lng": "85.6988618",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre"
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road",
+   "width_m": 2.74,
+   "width_src": "drawing 9 ft",
+   "cc124_mm": 102,
+   "cc136_mm": 102,
+   "sand_mm": 102,
+   "shoulder": "side berm + earth filling",
+   "note": "same template drawing as #21"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [],
+   "total": [
+    0.2895,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [],
+   "total": [
+    6.833358,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [],
+   "total": [
+    9.23505,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [],
+   "total": [
+    6.908628,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [],
+   "total": [
+    7.8165,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

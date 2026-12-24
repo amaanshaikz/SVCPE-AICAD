@@ -1,0 +1,27 @@
+{
+ "name": "CONSTRUCTION OF CC ROAD AT BAHALMUNDA PANITANKI ROAD UNDER KONABIRA GP.",
+ "code": "OD/368/3533/120809/421900/00187489",
+ "district": "Nuapada",
+ "block": "Komna",
+ "gp": "Konabira (GP)",
+ "kind": "cc_road",
+ "lat": "20.4787063",
+ "lng": "82.6793296",
+ "sanctioned": "300000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/UmNvUHp1dGpWeVBPNUNNemY5Nk11UT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3533/120809/6b06500dea6cb.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795576927.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795576926.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795576927.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795576929.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795576926.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3533/120809/6b06500e05943.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3533/120809/6b06500e0cd94.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0d582450119.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0d58b398302.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b100108d89b0.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795576996.pdf"
+ }
+}

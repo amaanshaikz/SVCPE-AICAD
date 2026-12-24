@@ -1,0 +1,28 @@
+{
+ "name": "Construction of CC drain at Nalagohira Market",
+ "code": "OD/348/3326/116707/395533/00184668",
+ "district": "Bhadrak",
+ "block": "Chandabali",
+ "gp": "Nalagohira (GP)",
+ "kind": "drain",
+ "lat": "20.8351667",
+ "lng": "86.83105",
+ "sanctioned": "335880",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/Znp5RXJOUFZ1MXF3am50UXlvOCtCQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3326/116707/6af16c264e0e5.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1794211454.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1794211453.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1794211453.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1794211456.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1794211453.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3326/116707/6af16c26820bc.pdf",
+  "worksite_photo.pdf": "https://ppms.odisha.gov.in/upload/worksite_photo/3326/116707/6af16c26ad013.pdf",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af1b120b46bd.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af1b198bcc85.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af2be06b700d.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1794211636.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796040344.pdf"
+ }
+}

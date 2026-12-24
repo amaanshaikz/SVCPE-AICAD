@@ -1,0 +1,28 @@
+{
+ "name": "CONST OF CC ROAD FROM RANIPUR TALASAHI TO GRAMA SALA AT RANIPUR",
+ "code": "OD/361/3450/119417/385625/00182715",
+ "district": "Kendujhar",
+ "block": "Jhumpura",
+ "gp": "Baria (GP)",
+ "kind": "cc_road",
+ "lat": "21.8480931",
+ "lng": "85.6450423",
+ "sanctioned": "350000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/UXFzU3JFRldORWdlb3hTd0xZZnlTQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3450/119417/6ae1fee1160f3.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1793197046.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1793197044.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1793197045.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1793197047.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1793197045.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3450/119417/6ae1fee122a26.pdf",
+  "worksite_photo.pdf": "https://ppms.odisha.gov.in/upload/worksite_photo/3450/119417/6ae1fee12cd14.pdf",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af40b837f426.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6af6db9d53faf.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b0e81facbd8d.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1793197101.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1797250726.pdf"
+ }
+}

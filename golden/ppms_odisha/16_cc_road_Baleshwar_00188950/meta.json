@@ -1,0 +1,27 @@
+{
+ "name": "Const. of New CC road from Chakradhar Nayak house to Muni Mandap.",
+ "code": "OD/346/3304/116211/393548/00188950",
+ "district": "Baleshwar",
+ "block": "Khaira",
+ "gp": "Govindapur (GP)",
+ "kind": "cc_road",
+ "lat": "21.2851748",
+ "lng": "86.5240679",
+ "sanctioned": "150000",
+ "scheme": "6th SFC Devolution of Fund",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/Vko1U0FTTnFjM3dJRE9EanlqdjlHQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3304/116211/6b084da2e35d6.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1796230889.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1796230887.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1796230888.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1796230892.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1796230888.pdf",
+  "location_map.pdf": "https://ppms.odisha.gov.in/upload/location_map/3304/116211/6b084da2f0a1d.pdf",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3304/116211/6b104ded5e4ea.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1a903b9835b.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1a90677218d.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b1a91450bf2a.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1796231297.pdf"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "id": "14_drain_Bhadrak_00181925",
+ "kind": "drain",
+ "name": "Const of Drain from Kedarpur Ghadei Sahi Murali Ghadei Land to Rama Pal Land",
+ "district": "Bhadrak",
+ "block": "Bhadrak",
+ "gp": "Kendarpur (GP)",
+ "lat": "21.0285818",
+ "lng": "86.5636661",
+ "sanctioned_inr": "396575",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "cc136_mm": 100,
+  "cc136_width_m": 0.75,
+  "sand_mm": 100,
+  "length_m": 105.0,
+  "rcc_bed_width_m": 0.75,
+  "rcc_bed_mm": 100,
+  "wall_height_m": 0.6,
+  "rcc": true
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/VWJTUzVRVjJ0ZjlpZTlJSkw2YkY5Zz09",
+ "inputs": {
+  "text": "Const of Drain from Kedarpur Ghadei Sahi Murali Ghadei Land to Rama Pal Land",
+  "place": "Kendarpur (GP), Bhadrak, Bhadrak, Odisha",
+  "lat": "21.0285818",
+  "lng": "86.5636661",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.png"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "cc136_mm": 100,
+   "cc136_width_m": 0.75,
+   "sand_mm": 100,
+   "length_m": 105.0,
+   "rcc_bed_width_m": 0.75,
+   "rcc_bed_mm": 100,
+   "wall_height_m": 0.6,
+   "rcc": true
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "rect_drain_rcc_open",
+   "clear_w_mm": 800,
+   "clear_h_mm": 700,
+   "wall_t_mm": 150,
+   "base_t_mm": 150,
+   "blinding_mm": 50,
+   "rebar": "Y10@300 both faces",
+   "note": "clean CAD detail with reinforcement"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Drain",
+     "no": 1.0,
+     "L": 105.0,
+     "B": 0.75,
+     "D": 0.75,
+     "qty": 59.063
+    }
+   ],
+   "total": [
+    59.0625,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Drain",
+     "no": 1.0,
+     "L": 105.0,
+     "B": 0.75,
+     "D": 0.1,
+     "qty": 7.875
+    }
+   ],
+   "total": [
+    7.875,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Drain",
+     "no": 1.0,
+     "L": 105.0,
+     "B": 0.75,
+     "D": 0.1,
+     "qty": 7.875
+    }
+   ],
+   "total": [
+    7.875,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0404A",
+   "desc": "Reinforced cement concrete work of M-20 grade with 20mm & down grade size black hard crush",
+   "rows": [
+    {
+     "desc": "Drain bed",
+     "no": 1.0,
+     "L": 105.0,
+     "B": 0.75,
+     "D": 0.1,
+     "qty": 7.875
+    },
+    {
+     "desc": "wall",
+     "no": 2.0,
+     "L": 105.0,
+     "B": 0.15,
+     "D": 0.6,
+     "qty": 18.9
+    }
+   ],
+   "total": [
+    26.775,
+    "cum"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "R.C.C. Work",
+   "code": "AR0409",
+   "desc": "Supplying, fitting, and placing uncoated HYSD bar reinforcement including labor charges fo",
+   "rows": [
+    {
+     "desc": "hysd steel",
+     "no": 1.0,
+     "L": 8.0,
+     "B": 0.0,
+     "D": 0.0,
+     "qty": 8.0
+    }
+   ],
+   "total": [
+    8.0,
+    "Qntl"
+   ]
+  },
+  {
+   "no": 6,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "drain",
+     "no": 2.0,
+     "L": 105.0,
+     "B": 2.0,
+     "D": 0.6,
+     "qty": 252.0
+    }
+   ],
+   "total": [
+    252.0,
+    "Sqm"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}

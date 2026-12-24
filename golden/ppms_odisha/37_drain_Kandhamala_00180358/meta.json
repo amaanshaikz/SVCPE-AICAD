@@ -1,0 +1,28 @@
+{
+ "name": "Construction of Drain from Barpadasahi to Bus Stand",
+ "code": "OD/359/3432/119009/415950/00180358",
+ "district": "Kandhamala",
+ "block": "Tikabali",
+ "gp": "Tikaballi (GP)",
+ "kind": "drain",
+ "lat": "20.239868",
+ "lng": "84.3498942",
+ "sanctioned": "400000",
+ "scheme": "Bikashita Gaon Bikashita Odisha",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/TGt1N3phdWNGL0NwbGJBK1gwYlFvQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3432/119009/6ad2b314265ca.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1792195155.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1792195153.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1792195154.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1792195156.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1792195154.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3432/119009/6ad2b314301e6.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3432/119009/6ad2b314393ff.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aeac07fe4865.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6aec2ed014ebb.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6afd463051597.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1792195215.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796211777.pdf"
+ }
+}

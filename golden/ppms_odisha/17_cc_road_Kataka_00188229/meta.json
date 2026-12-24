@@ -1,0 +1,28 @@
+{
+ "name": "Const of CC road from Chaudaman Chhak to Saraswatipur School",
+ "code": "OD/350/3332/275417/399211/00188229",
+ "district": "Kataka",
+ "block": "Athagada",
+ "gp": "Radhakrushnapur (GP)",
+ "kind": "cc_road",
+ "lat": "20.6083784",
+ "lng": "85.7522624",
+ "sanctioned": "1000000",
+ "scheme": "5th SFC Grant in Aid",
+ "source_page": "https://ppms.odisha.gov.in/asset-view/UW8wZFhoaGE0Q2czSUs5VFZ2blVqQT09",
+ "files": {
+  "drawing.pdf": "https://ppms.odisha.gov.in/upload/drawing/3332/275417/6b03267dceed9.pdf",
+  "estimate_doc.pdf": "https://ppms.odisha.gov.in/upload/estimate_doc/estimate_doc_1795370195.pdf",
+  "abstract_doc.pdf": "https://ppms.odisha.gov.in/upload/abstract_doc/abstract_doc_1795370194.pdf",
+  "analysis_doc.pdf": "https://ppms.odisha.gov.in/upload/analysis_doc/analysis_doc_1795370195.pdf",
+  "est_dpr.pdf": "https://ppms.odisha.gov.in/upload/est_dpr/est_dpr_1795370197.pdf",
+  "lead_doc.pdf": "https://ppms.odisha.gov.in/upload/lead_doc/lead_doc_1795370194.pdf",
+  "location_map.jpeg": "https://ppms.odisha.gov.in/upload/location_map/3332/275417/6b03267de9de7.jpeg",
+  "worksite_photo.jpeg": "https://ppms.odisha.gov.in/upload/worksite_photo/3332/275417/6b03267e07553.jpeg",
+  "statusimage_1.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b03deea841ec.jpg",
+  "statusimage_2.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b07f190cac69.jpg",
+  "statusimage_3.jpg": "https://ppms.odisha.gov.in/upload/statusimage/6b094bc4f0a91.jpg",
+  "ts_doc.pdf": "https://ppms.odisha.gov.in/upload/ts_doc/ts_doc_1795411126.pdf",
+  "msrmt_doc.pdf": "https://ppms.odisha.gov.in/upload/msrmt_doc/msrmt_doc_1796651356.pdf"
+ }
+}

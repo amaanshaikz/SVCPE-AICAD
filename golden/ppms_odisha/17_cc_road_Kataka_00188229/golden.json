@@ -1,0 +1,184 @@
+{
+ "id": "17_cc_road_Kataka_00188229",
+ "kind": "cc_road",
+ "name": "Const of CC road from Chaudaman Chhak to Saraswatipur School",
+ "district": "Kataka",
+ "block": "Athagada",
+ "gp": "Radhakrushnapur (GP)",
+ "lat": "20.6083784",
+ "lng": "85.7522624",
+ "sanctioned_inr": "1000000",
+ "scheme": "5th SFC Grant in Aid",
+ "drawing_grade": "A",
+ "estimate_quality": "good",
+ "tier": "A",
+ "photos": 4,
+ "params_auto": {
+  "units": "metre",
+  "length_m": 50.0,
+  "width_m": 12.0,
+  "cc124_mm": 250,
+  "cc136_mm": 290,
+  "cc136_width_m": 12.0,
+  "sand_mm": 330
+ },
+ "note": "",
+ "source": "https://ppms.odisha.gov.in/asset-view/UW8wZFhoaGE0Q2czSUs5VFZ2blVqQT09",
+ "inputs": {
+  "text": "Const of CC road from Chaudaman Chhak to Saraswatipur School",
+  "place": "Radhakrushnapur (GP), Athagada, Kataka, Odisha",
+  "lat": "20.6083784",
+  "lng": "85.7522624",
+  "photos": [
+   "statusimage_1.jpg",
+   "statusimage_2.jpg",
+   "statusimage_3.jpg",
+   "worksite_photo.jpeg"
+  ],
+  "location_map": "location_map.jpeg"
+ },
+ "truth": {
+  "drawing": [
+   "drawing.pdf"
+  ],
+  "estimate": "estimate_doc.pdf",
+  "params": {
+   "units": "metre",
+   "length_m": 50.0,
+   "width_m": 12.0,
+   "cc124_mm": 250,
+   "cc136_mm": 290,
+   "cc136_width_m": 12.0,
+   "sand_mm": 330
+  },
+  "status": "verified from drawing (+estimate for width); engineer sign-off pending; where drawing and estimate disagree the estimate value is used and the drawing value is kept under conflicts",
+  "params_verified": {
+   "structure": "cc_road",
+   "width_m": 3.66,
+   "width_src": "estimate 12 ft",
+   "cc124_mm": 100,
+   "cc136_mm": 100,
+   "sand_mm": 50,
+   "shoulder": "earth filling both sides"
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "head": "Earth Work",
+   "code": "AR0102aa",
+   "desc": "Earth work in hard soil or gravelly soil foundation & plinth within 50m. Initial lead and ",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 673.0,
+     "B": 0.75,
+     "D": 0.5,
+     "qty": 14.284
+    }
+   ],
+   "total": [
+    14.284425,
+    "cum"
+   ]
+  },
+  {
+   "no": 2,
+   "head": "Earth Work",
+   "code": "AR0115",
+   "desc": "Filling foundation and plinth with sand well watered and rammed",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 673.0,
+     "B": 0.75,
+     "D": 0.33,
+     "qty": 9.428
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 10.5,
+     "D": 0.33,
+     "qty": 4.903
+    }
+   ],
+   "total": [
+    75.421764,
+    "cum"
+   ]
+  },
+  {
+   "no": 3,
+   "head": "Concrete",
+   "code": "AR0303",
+   "desc": "Cement concrete (1:3:6) with 4 cm. Crusher Broken hard granite metal",
+   "rows": [
+    {
+     "desc": "Cut off",
+     "no": 2.0,
+     "L": 673.0,
+     "B": 0.75,
+     "D": 0.5,
+     "qty": 14.284
+    },
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 12.0,
+     "D": 0.29,
+     "qty": 4.924
+    }
+   ],
+   "total": [
+    80.564157,
+    "cum"
+   ]
+  },
+  {
+   "no": 4,
+   "head": "R.C.C. Work",
+   "code": "AR0410c",
+   "desc": "R.C.C. foundation , plinth band and footings bases of columns mass concrete precast slabs ",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 2.0,
+     "L": 673.0,
+     "B": 0.92,
+     "D": 0.093,
+     "qty": 115.04
+    }
+   ],
+   "total": [
+    115.039928,
+    "Sqm"
+   ]
+  },
+  {
+   "no": 5,
+   "head": "Concrete",
+   "code": "AR0307",
+   "desc": "Cement concrete (1:2:4)with 12mm size hard broken granite chips per 1cum",
+   "rows": [
+    {
+     "desc": "Road",
+     "no": 1.0,
+     "L": 50.0,
+     "B": 12.0,
+     "D": 0.25,
+     "qty": 4.245
+    }
+   ],
+   "total": [
+    57.1377,
+    "cum"
+   ]
+  }
+ ],
+ "in_golden_set": true
+}
